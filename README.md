@@ -1,7 +1,6 @@
 # 『서역중화해동불조원류』 해동원류 법맥 네트워크 데이터 / Data on the Dharma Lineage Network
 
-이 저장소는 『서역중화해동불조원류」 해동원류에 기록된 3,321명의 승려에 대한 노드와 엣지 데이터, 그리고 gephi로 출력한 네트워크 그래프 파일을 공유합니다.
-This repository shares node and edge data for 3,321 monks recorded in the Haedong-wonlyu海東源流 section of the Seoyeogjunghwa-haedongbuljowonlyu西域中華海東佛祖源流(The Origin of the Buddha Lineage in the Western Regions, China, and Korea. hereafter Buljowonlyu), along with network graph files exported via Gephi.
+이 저장소는 『서역중화해동불조원류』 해동원류에 기록된 3,321명의 승려에 대한 노드와 엣지 데이터, 그리고 gephi로 출력한 네트워크 그래프 파일을 공유합니다. / This repository shares node and edge data for 3,321 monks recorded in the Haedong-wonlyu海東源流 section of the Seoyeogjunghwa-haedongbuljowonlyu西域中華海東佛祖源流(The Origin of the Buddha Lineage in the Western Regions, China, and Korea. hereafter Buljowonlyu), along with network graph files exported via Gephi.
 
 ---
 
