@@ -1,0 +1,3323 @@
+source,target,relation
+나옹 혜근,무학 자초,hasDisciple
+나옹 혜근,지천,hasDisciple
+나옹 혜근,고산 승사,hasDisciple
+나옹 혜근,본공 경원,hasDisciple
+나옹 혜근,각호,hasDisciple
+나옹 혜근,지연,hasDisciple
+나옹 혜근,고봉 법장,hasDisciple
+나옹 혜근,설우유,hasDisciple
+나옹 혜근,유곡 각굉,hasDisciple
+나옹 혜근,일암 상우,hasDisciple
+나옹 혜근,야운 각우,hasDisciple
+나옹 혜근,석실 각련,hasDisciple
+나옹 혜근,중영 각웅,hasDisciple
+나옹 혜근,달순,hasDisciple
+나옹 혜근,계향,hasDisciple
+나옹 혜근,계철,hasDisciple
+나옹 혜근,각관,hasDisciple
+나옹 혜근,굉여,hasDisciple
+나옹 혜근,굉숙,hasDisciple
+나옹 혜근,천규,hasDisciple
+나옹 혜근,가중,hasDisciple
+나옹 혜근,죽오,hasDisciple
+나옹 혜근,각공,hasDisciple
+나옹 혜근,각분,hasDisciple
+나옹 혜근,보명,hasDisciple
+나옹 혜근,각조,hasDisciple
+나옹 혜근,각영_1,hasDisciple
+나옹 혜근,각희,hasDisciple
+나옹 혜근,각란,hasDisciple
+나옹 혜근,호명,hasDisciple
+나옹 혜근,각미_1,hasDisciple
+나옹 혜근,지일,hasDisciple
+나옹 혜근,지정,hasDisciple
+무학 자초,함허 기화,hasDisciple
+무학 자초,퇴은 장휴,hasDisciple
+무학 자초,월강 보경,hasDisciple
+무학 자초,급암 도사,hasDisciple
+무학 자초,조월 해징,hasDisciple
+무학 자초,옥봉 혜진,hasDisciple
+무학 자초,해수,hasDisciple
+무학 자초,행희,hasDisciple
+무학 자초,윤오,hasDisciple
+무학 자초,달명,hasDisciple
+무학 자초,홍준,hasDisciple
+무학 자초,야천,hasDisciple
+무학 자초,도연,hasDisciple
+무학 자초,각미_2,hasDisciple
+무학 자초,홍예,hasDisciple
+무학 자초,문수,hasDisciple
+무학 자초,윤징,hasDisciple
+무학 자초,지생,hasDisciple
+지천,조안,hasDisciple
+지천,지수,hasDisciple
+고봉 법장,상제,hasDisciple
+고봉 법장,해선,hasDisciple
+고봉 법장,웅각,hasDisciple
+태고 보우,환암 혼수,hasDisciple
+환암 혼수,구곡 각운,hasDisciple
+환암 혼수,평원,hasDisciple
+환암 혼수,분,hasDisciple
+환암 혼수,등계,hasDisciple
+환암 혼수,안,hasDisciple
+환암 혼수,상자,hasDisciple
+구곡 각운,벽계 정심,hasDisciple
+구곡 각운,천봉 만우,hasDisciple
+구곡 각운,고암 천긍,hasDisciple
+벽계 정심,벽송 지엄,hasDisciple
+벽계 정심,묘각 수미,hasDisciple
+벽계 정심,정연 법준,hasDisciple
+묘각 수미,홍월,hasDisciple
+정연 법준,백하 선운,hasDisciple
+백하 선운,연하 옥정,hasDisciple
+벽송 지엄,부용 영관,hasDisciple
+벽송 지엄,경성 일선,hasDisciple
+벽송 지엄,추월 조능,hasDisciple
+벽송 지엄,숭인 설은,hasDisciple
+벽송 지엄,원오 일진,hasDisciple
+경성 일선,성준_1,hasDisciple
+경성 일선,일정,hasDisciple
+경성 일선,선등,hasDisciple
+경성 일선,의변,hasDisciple
+부용 영관,청허 휴정,hasDisciple
+부용 영관,부휴 선수,hasDisciple
+부용 영관,청하 법융,hasDisciple
+부용 영관,대선 정원,hasDisciple
+부용 영관,신옹,hasDisciple
+부용 영관,영지,hasDisciple
+부용 영관,영응,hasDisciple
+부용 영관,진기_1,hasDisciple
+부용 영관,진의,hasDisciple
+청허 휴정,완허 원준,hasDisciple
+청허 휴정,현빈 인영,hasDisciple
+청허 휴정,송운 유정,hasDisciple
+청허 휴정,편양 언기,hasDisciple
+청허 휴정,소요 태능,hasDisciple
+청허 휴정,기암 법견,hasDisciple
+청허 휴정,무염 성정,hasDisciple
+청허 휴정,설잠,hasDisciple
+청허 휴정,보응 해일,hasDisciple
+청허 휴정,청연 자휴,hasDisciple
+청허 휴정,향봉 행주,hasDisciple
+청허 휴정,정관 일선,hasDisciple
+청허 휴정,백연 덕운,hasDisciple
+청허 휴정,보진,hasDisciple
+청허 휴정,쌍흘,hasDisciple
+청허 휴정,제월 경헌,hasDisciple
+청허 휴정,영월 청학,hasDisciple
+청허 휴정,송헌 희감,hasDisciple
+청허 휴정,호영 옥창,hasDisciple
+청허 휴정,무영 영숙,hasDisciple
+청허 휴정,허영 장육,hasDisciple
+청허 휴정,보감,hasDisciple
+청허 휴정,보희,hasDisciple
+청허 휴정,중관 해안,hasDisciple
+청허 휴정,진묵 일옥,hasDisciple
+청허 휴정,휴운 담언,hasDisciple
+청허 휴정,취운 학린,hasDisciple
+청허 휴정,취진 의영,hasDisciple
+청허 휴정,추월 은휴,hasDisciple
+청허 휴정,관매 설매,hasDisciple
+청허 휴정,응화 진일,hasDisciple
+청허 휴정,명진 수일_1,hasDisciple
+청허 휴정,기허 영규,hasDisciple
+청허 휴정,무염 계훈_1,hasDisciple
+청허 휴정,청매 인오,hasDisciple
+완허 원준,서응 응상,hasDisciple
+완허 원준,적조 보경,hasDisciple
+완허 원준,청소 성천,hasDisciple
+완허 원준,백허 명조,hasDisciple
+현빈 인영,원응 석언,hasDisciple
+송운 유정,송월 응상,hasDisciple
+송운 유정,호구 계주,hasDisciple
+송운 유정,청하 인잠,hasDisciple
+송운 유정,혜구,hasDisciple
+송운 유정,행정,hasDisciple
+송월 응상,허백 명조,hasDisciple
+송월 응상,춘파 쌍언,hasDisciple
+송월 응상,선월 묘징,hasDisciple
+송월 응상,금봉 천오,hasDisciple
+송월 응상,고암 심인,hasDisciple
+송월 응상,월영 성수,hasDisciple
+송월 응상,강서 각영,hasDisciple
+송월 응상,대성 태인,hasDisciple
+송월 응상,지헌 법명,hasDisciple
+허백 명조,송파 의흠,hasDisciple
+허백 명조,청파 각흠,hasDisciple
+허백 명조,취백 숭헌,hasDisciple
+허백 명조,영허 상민,hasDisciple
+허백 명조,퇴휴 정즙,hasDisciple
+허백 명조,퇴휴 시승,hasDisciple
+허백 명조,서명 보은,hasDisciple
+허백 명조,자음 보영,hasDisciple
+허백 명조,함월 태헌,hasDisciple
+허백 명조,가식 정특,hasDisciple
+허백 명조,미타 회옥,hasDisciple
+허백 명조,월해 의해,hasDisciple
+허백 명조,현계 광혜,hasDisciple
+허백 명조,심경 삼인,hasDisciple
+허백 명조,취진 선민,hasDisciple
+허백 명조,무멸 의엄,hasDisciple
+허백 명조,남인_1,hasDisciple
+허백 명조,경한,hasDisciple
+허백 명조,신엄,hasDisciple
+송파 의흠,설월 계습,hasDisciple
+송파 의흠,금산 일종,hasDisciple
+송파 의흠,인휴,hasDisciple
+송파 의흠,삼명,hasDisciple
+송파 의흠,숭탄,hasDisciple
+송파 의흠,법성,hasDisciple
+송파 의흠,성언_1,hasDisciple
+송파 의흠,성엄,hasDisciple
+설월 계습,설암 지원,hasDisciple
+설월 계습,오허 계언,hasDisciple
+설월 계습,현준_1,hasDisciple
+설월 계습,정원,hasDisciple
+설암 지원,현백 선수,hasDisciple
+설암 지원,용암 자환,hasDisciple
+설암 지원,고환 능문,hasDisciple
+설암 지원,삼천 종묵,hasDisciple
+설암 지원,지월 순철,hasDisciple
+현백 선수,청월 국선,hasDisciple
+현백 선수,벽파 청매,hasDisciple
+현백 선수,종변,hasDisciple
+현백 선수,초운,hasDisciple
+청월 국선,운영 사준,hasDisciple
+청월 국선,벽담 혜심,hasDisciple
+청월 국선,학봉 금호,hasDisciple
+청월 국선,숭변,hasDisciple
+청월 국선,형기,hasDisciple
+벽담 혜심,우화 치흡,hasDisciple
+벽담 혜심,환진 명규,hasDisciple
+벽담 혜심,향파 금연,hasDisciple
+벽담 혜심,청암 설화,hasDisciple
+벽담 혜심,소요 임성,hasDisciple
+벽담 혜심,설봉 초화,hasDisciple
+벽담 혜심,용성 종렴,hasDisciple
+벽담 혜심,봉암 환형,hasDisciple
+벽담 혜심,금포 보윤,hasDisciple
+벽담 혜심,미봉 환경,hasDisciple
+벽담 혜심,벽화 청안,hasDisciple
+벽담 혜심,환종 홍제,hasDisciple
+벽담 혜심,벽송 묘원,hasDisciple
+벽담 혜심,용호 민현,hasDisciple
+벽담 혜심,화봉 의심,hasDisciple
+소요 임성,은월 처종,hasDisciple
+소요 임성,포허 초율,hasDisciple
+소요 임성,호월 승택,hasDisciple
+봉암 환형,초활,hasDisciple
+미봉 환경,충허 환심,hasDisciple
+미봉 환경,남월 환붕,hasDisciple
+벽파 청매,율암 서초,hasDisciple
+벽파 청매,혜은,hasDisciple
+벽파 청매,정명,hasDisciple
+용암 자환,적조 처웅,hasDisciple
+적조 처웅,송암 도율,hasDisciple
+적조 처웅,상암 금잠,hasDisciple
+적조 처웅,석암 처능,hasDisciple
+적조 처웅,백허 태임,hasDisciple
+적조 처웅,송악 광찰,hasDisciple
+청파 각흠,금하 일심,hasDisciple
+청파 각흠,송곡 초습,hasDisciple
+청파 각흠,현허 설명,hasDisciple
+현허 설명,명월 초엄,hasDisciple
+금하 일심,송암 두헌,hasDisciple
+금하 일심,설봉 지인,hasDisciple
+금하 일심,추공 신엄,hasDisciple
+금하 일심,자응 극진,hasDisciple
+송암 두헌,청연 학유,hasDisciple
+송암 두헌,영허 여호,hasDisciple
+송암 두헌,환허 태붕,hasDisciple
+송암 두헌,벽봉 축임,hasDisciple
+청연 학유,취허 채훈,hasDisciple
+청연 학유,적조 묘수,hasDisciple
+취허 채훈,무영 금탄,hasDisciple
+취허 채훈,영해 삼안,hasDisciple
+취허 채훈,유곡 행정,hasDisciple
+취허 채훈,월영 행전,hasDisciple
+취허 채훈,송영 신헌,hasDisciple
+무영 금탄,용암 상웅,hasDisciple
+적조 묘수,남명 덕환,hasDisciple
+영허 여호,백봉 순서,hasDisciple
+영허 여호,송봉 상연,hasDisciple
+영허 여호,환적 진묵,hasDisciple
+영허 여호,월송 초경,hasDisciple
+영허 여호,풍암 월전,hasDisciple
+영허 여호,은곡 해흠,hasDisciple
+영허 여호,봉암 형철,hasDisciple
+영허 여호,능허 청학,hasDisciple
+영허 여호,낙허 총휴,hasDisciple
+백봉 순서,정곡 금추,hasDisciple
+송봉 상연,해월 취성,hasDisciple
+송봉 상연,월곡 광해,hasDisciple
+송봉 상연,찬흡,hasDisciple
+환적 진묵,호암 법탄,hasDisciple
+환적 진묵,청송 승헌,hasDisciple
+호암 법탄,경성 돈각,hasDisciple
+월송 초경,연월 궤성,hasDisciple
+풍암 월전,척암 탄형,hasDisciple
+환허 태붕,설송 육찰,hasDisciple
+환허 태붕,환월 수오,hasDisciple
+환허 태붕,한영 행흡,hasDisciple
+환허 태붕,벽파 치읍,hasDisciple
+환허 태붕,월봉 우화,hasDisciple
+환허 태붕,금파 서정,hasDisciple
+환허 태붕,송봉 두훈,hasDisciple
+환허 태붕,서악 관현,hasDisciple
+환허 태붕,성곡 청각,hasDisciple
+환허 태붕,제허 상흘,hasDisciple
+벽봉 축임,혜월 원극,hasDisciple
+벽봉 축임,송봉 쾌은,hasDisciple
+벽봉 축임,송곡 쾌오,hasDisciple
+설봉 지인,허월 문찬,hasDisciple
+설봉 지인,설파 청연,hasDisciple
+허월 문찬,청암 종위,hasDisciple
+청암 종위,해공 긍추,hasDisciple
+추공 신엄,활연 각청,hasDisciple
+활연 각청,청송 설영,hasDisciple
+청송 설영,풍계 금찰,hasDisciple
+자응 극진,백화 요상,hasDisciple
+자응 극진,현화 청안,hasDisciple
+취백 숭헌,도행,hasDisciple
+영허 상민,월화 승엄,hasDisciple
+영허 상민,호월 경흡,hasDisciple
+영허 상민,해연 설환,hasDisciple
+영허 상민,허월 도휴,hasDisciple
+퇴휴 시승,풍월 영건,hasDisciple
+풍월 영건,청매 부인,hasDisciple
+춘파 쌍언,허곡 나백,hasDisciple
+춘파 쌍언,법흥 혜거,hasDisciple
+춘파 쌍언,재운 법연,hasDisciple
+춘파 쌍언,보정,hasDisciple
+춘파 쌍언,새존,hasDisciple
+허곡 나백,명암 석제,hasDisciple
+허곡 나백,송암 상학,hasDisciple
+허곡 나백,금파 재징,hasDisciple
+허곡 나백,소미 각선,hasDisciple
+허곡 나백,운파 청안,hasDisciple
+허곡 나백,천제,hasDisciple
+허곡 나백,광계,hasDisciple
+허곡 나백,의윤,hasDisciple
+허곡 나백,지웅,hasDisciple
+명암 석제,월파 충휘,hasDisciple
+명암 석제,용계 삼은,hasDisciple
+명암 석제,선진 수침,hasDisciple
+명암 석제,청파 행연,hasDisciple
+명암 석제,수흠_1,hasDisciple
+월파 충휘,서운 일주,hasDisciple
+월파 충휘,상연,hasDisciple
+용계 삼은,용암 자유,hasDisciple
+용계 삼은,용파 혜일,hasDisciple
+용암 자유,춘곡 수초,hasDisciple
+용암 자유,동곡 응관,hasDisciple
+송암 상학,해월 초일,hasDisciple
+송암 상학,추월 의준,hasDisciple
+송암 상학,원조 도눌,hasDisciple
+송암 상학,초훈,hasDisciple
+송암 상학,유변,hasDisciple
+해월 초일,규영 수행,hasDisciple
+규영 수행,송계 선변,hasDisciple
+규영 수행,오봉 의민,hasDisciple
+오봉 의민,동봉 여관,hasDisciple
+오봉 의민,쾌연 쾌문,hasDisciple
+오봉 의민,허조 호선,hasDisciple
+오봉 의민,월호 돈선,hasDisciple
+오봉 의민,호경 원혜,hasDisciple
+오봉 의민,적홍,hasDisciple
+오봉 의민,종율,hasDisciple
+동봉 여관,문곡 임우,hasDisciple
+동봉 여관,해징,hasDisciple
+운파 청안,월봉 쌍식,hasDisciple
+운파 청안,인암 문언,hasDisciple
+월봉 쌍식,함곡 보연,hasDisciple
+월봉 쌍식,송악 의탄,hasDisciple
+월봉 쌍식,학송 금찰,hasDisciple
+함곡 보연,월영 자익,hasDisciple
+지웅,구파 신담,hasDisciple
+구파 신담,낭월 고심,hasDisciple
+선월 묘징,북종 충해,hasDisciple
+금봉 천오,백화 형주,hasDisciple
+금봉 천오,함해 유열,hasDisciple
+백화 형주,함인 성호,hasDisciple
+백화 형주,함일 타영,hasDisciple
+함인 성호,양진 능오,hasDisciple
+양진 능오,풍양 계주,hasDisciple
+함일 타영,연곡 서경,hasDisciple
+함일 타영,보운 취종,hasDisciple
+함일 타영,금파 초유,hasDisciple
+연곡 서경,환월 택순,hasDisciple
+연곡 서경,환해 국환,hasDisciple
+금파 초유,월화 상조,hasDisciple
+고암 심인,월파 탄현,hasDisciple
+호구 계주,능파 초성,hasDisciple
+청매 인오,호감 해일,hasDisciple
+청매 인오,벽운 쌍운,hasDisciple
+청매 인오,백월 담의,hasDisciple
+벽운 쌍운,무영 탄헌,hasDisciple
+무영 탄헌,쌍명 현응,hasDisciple
+쌍명 현응,취봉 해영,hasDisciple
+쌍명 현응,축민,hasDisciple
+취봉 해영,경일,hasDisciple
+취봉 해영,남인_2,hasDisciple
+중관 해안,능허 청간,hasDisciple
+능허 청간,형곡 복환,hasDisciple
+형곡 복환,월화 탄천,hasDisciple
+월화 탄천,명진 여식,hasDisciple
+월화 탄천,중봉 찬익,hasDisciple
+월화 탄천,동명 천조,hasDisciple
+명진 여식,태허 극초,hasDisciple
+명진 여식,금파 태한,hasDisciple
+명진 여식,적조 쌍옥,hasDisciple
+태허 극초,낙암 만선,hasDisciple
+태허 극초,월성 비은,hasDisciple
+월성 비은,성암 계수,hasDisciple
+월성 비은,자암 성일,hasDisciple
+월성 비은,용파 치성,hasDisciple
+동명 천조,나암 숙우,hasDisciple
+편양 언기,풍담 의심,hasDisciple
+편양 언기,청엄 석민,hasDisciple
+편양 언기,회경 홍변,hasDisciple
+편양 언기,함영 계진,hasDisciple
+편양 언기,환적 의천,hasDisciple
+편양 언기,적조 혜상,hasDisciple
+편양 언기,자영 천신,hasDisciple
+편양 언기,호영 보정,hasDisciple
+편양 언기,응월 장익,hasDisciple
+편양 언기,완송 덕여,hasDisciple
+편양 언기,심화 각초,hasDisciple
+편양 언기,명진 쌍체,hasDisciple
+편양 언기,수월 지엄,hasDisciple
+편양 언기,우화 설청,hasDisciple
+편양 언기,완월 청심,hasDisciple
+편양 언기,선불 의숭,hasDisciple
+편양 언기,추월 영규,hasDisciple
+편양 언기,월영 처인,hasDisciple
+편양 언기,진월 자취,hasDisciple
+편양 언기,낙포 모하,hasDisciple
+편양 언기,고달 만휴,hasDisciple
+편양 언기,화장 혜당,hasDisciple
+편양 언기,금강 책준,hasDisciple
+편양 언기,쌍인,hasDisciple
+편양 언기,보순,hasDisciple
+편양 언기,천기,hasDisciple
+편양 언기,진일,hasDisciple
+편양 언기,태영_1,hasDisciple
+편양 언기,운기,hasDisciple
+편양 언기,계환,hasDisciple
+편양 언기,묘징,hasDisciple
+편양 언기,종관,hasDisciple
+편양 언기,학순,hasDisciple
+편양 언기,각지,hasDisciple
+편양 언기,문진,hasDisciple
+풍담 의심,상봉 정원,hasDisciple
+풍담 의심,월담 설제,hasDisciple
+풍담 의심,월저 도안,hasDisciple
+풍담 의심,기영 서운,hasDisciple
+풍담 의심,영허 찬영,hasDisciple
+풍담 의심,송계 원휘,hasDisciple
+풍담 의심,송원 풍열,hasDisciple
+풍담 의심,추계 삼인,hasDisciple
+풍담 의심,적조 운밀,hasDisciple
+풍담 의심,풍계 명찰,hasDisciple
+풍담 의심,설봉 자징,hasDisciple
+풍담 의심,청송 도정,hasDisciple
+풍담 의심,벽파 법징,hasDisciple
+풍담 의심,환연 장륙,hasDisciple
+풍담 의심,백봉 천순,hasDisciple
+풍담 의심,벽허 만휴,hasDisciple
+풍담 의심,월화 탄매,hasDisciple
+풍담 의심,천연 태영,hasDisciple
+풍담 의심,계륜 의웅,hasDisciple
+풍담 의심,한영 성린,hasDisciple
+풍담 의심,월조 해기,hasDisciple
+풍담 의심,치악 정인,hasDisciple
+풍담 의심,운봉 대지,hasDisciple
+풍담 의심,무구 일여,hasDisciple
+풍담 의심,원실 청량,hasDisciple
+풍담 의심,산수 지인,hasDisciple
+풍담 의심,추월 삼흘,hasDisciple
+풍담 의심,보당 준기,hasDisciple
+풍담 의심,청계 묘수,hasDisciple
+풍담 의심,서하 지영,hasDisciple
+풍담 의심,자우 삼익,hasDisciple
+풍담 의심,벽계 구이,hasDisciple
+풍담 의심,송암 성진,hasDisciple
+풍담 의심,안탑 인잠,hasDisciple
+풍담 의심,학성 혜사,hasDisciple
+풍담 의심,병계 일름,hasDisciple
+풍담 의심,비휴 묘견,hasDisciple
+풍담 의심,월성 광안,hasDisciple
+풍담 의심,백환,hasDisciple
+풍담 의심,굉원,hasDisciple
+풍담 의심,쌍순,hasDisciple
+풍담 의심,시철,hasDisciple
+풍담 의심,도흠,hasDisciple
+풍담 의심,도선,hasDisciple
+풍담 의심,의상,hasDisciple
+풍담 의심,풍계,hasDisciple
+상봉 정원,낙암 의눌,hasDisciple
+상봉 정원,운파 체의,hasDisciple
+상봉 정원,취봉 보청,hasDisciple
+상봉 정원,관파 두옥,hasDisciple
+상봉 정원,낙빈 홍제,hasDisciple
+상봉 정원,운파 현신,hasDisciple
+상봉 정원,한영 각초,hasDisciple
+상봉 정원,한계 설징,hasDisciple
+상봉 정원,월파 묵영,hasDisciple
+상봉 정원,운암 옥준,hasDisciple
+상봉 정원,송암 상능,hasDisciple
+상봉 정원,명순,hasDisciple
+상봉 정원,방인_1,hasDisciple
+상봉 정원,덕준,hasDisciple
+상봉 정원,처호,hasDisciple
+상봉 정원,경청,hasDisciple
+상봉 정원,유묵,hasDisciple
+상봉 정원,현휘,hasDisciple
+낙암 의눌,청파 태숙,hasDisciple
+낙암 의눌,동파 진흘,hasDisciple
+낙암 의눌,쌍악 성정,hasDisciple
+낙암 의눌,원공 덕견,hasDisciple
+낙암 의눌,환운 채붕,hasDisciple
+낙암 의눌,우화 각총_1,hasDisciple
+낙암 의눌,침월 현휘,hasDisciple
+낙암 의눌,해봉 유기,hasDisciple
+낙암 의눌,학봉 원정,hasDisciple
+낙암 의눌,치찬,hasDisciple
+낙암 의눌,서학,hasDisciple
+낙암 의눌,태영_2,hasDisciple
+낙암 의눌,새선,hasDisciple
+낙암 의눌,쌍일,hasDisciple
+낙암 의눌,허심,hasDisciple
+낙암 의눌,취건,hasDisciple
+낙암 의눌,연오,hasDisciple
+운파 체의,금파 대겸,hasDisciple
+취봉 보청,월하 자휘,hasDisciple
+관파 두옥,서곡 찬연,hasDisciple
+관파 두옥,의양 탄눌,hasDisciple
+낙빈 홍제,기성 쾌선,hasDisciple
+낙빈 홍제,인우,hasDisciple
+낙빈 홍제,지해,hasDisciple
+기성 쾌선,송암 담화,hasDisciple
+기성 쾌선,체영 쾌민,hasDisciple
+기성 쾌선,봉암 지성,hasDisciple
+기성 쾌선,보월 혜징,hasDisciple
+기성 쾌선,몽암 보신,hasDisciple
+기성 쾌선,진희,hasDisciple
+보월 혜징,이곡 초원,hasDisciple
+보월 혜징,와룡 성한,hasDisciple
+보월 혜징,경수,hasDisciple
+운파 현신,함영 쌍규,hasDisciple
+운파 현신,제해 초행,hasDisciple
+운파 현신,추월 색행,hasDisciple
+운파 현신,홍파 일선,hasDisciple
+함영 쌍규,설봉 관성,hasDisciple
+함영 쌍규,한매 해침,hasDisciple
+함영 쌍규,청원 지환,hasDisciple
+설봉 관성,해월 경율,hasDisciple
+설봉 관성,선월 상린,hasDisciple
+설봉 관성,송악 행안,hasDisciple
+설봉 관성,양곡 명연,hasDisciple
+해월 경율,화월 원일,hasDisciple
+해월 경율,계월 민기,hasDisciple
+해월 경율,춘파 취인,hasDisciple
+선월 상린,화곡 의선,hasDisciple
+선월 상린,연담 정학,hasDisciple
+선월 상린,성암 쾌행,hasDisciple
+선월 상린,용봉 연회,hasDisciple
+선월 상린,낙국 승선,hasDisciple
+선월 상린,월계 금열,hasDisciple
+월저 도안,설암 추붕,hasDisciple
+월저 도안,추곡 처호,hasDisciple
+월저 도안,연파 설형,hasDisciple
+월저 도안,성하 연담,hasDisciple
+월저 도안,명진 수일_2,hasDisciple
+월저 도안,호암 금하,hasDisciple
+월저 도안,천허 선웅,hasDisciple
+월저 도안,월암 진수,hasDisciple
+월저 도안,용암 대청,hasDisciple
+월저 도안,심선 대핵,hasDisciple
+월저 도안,현우 지핵,hasDisciple
+월저 도안,매곡 자눌,hasDisciple
+월저 도안,용담 천연,hasDisciple
+월저 도안,구봉 관방,hasDisciple
+월저 도안,취운 송헌,hasDisciple
+월저 도안,연곡 성원,hasDisciple
+월저 도안,허곡 신찬,hasDisciple
+월저 도안,은암 사현,hasDisciple
+월저 도안,금파 보성,hasDisciple
+월저 도안,각암 설우,hasDisciple
+월저 도안,예향 연종,hasDisciple
+월저 도안,봉산 청원,hasDisciple
+월저 도안,강서 법기,hasDisciple
+월저 도안,현만 성일,hasDisciple
+월저 도안,무궁 승익,hasDisciple
+월저 도안,환암 종심,hasDisciple
+월저 도안,송곡 계정,hasDisciple
+월저 도안,서학 대유,hasDisciple
+월저 도안,낙서 천신,hasDisciple
+월저 도안,순정,hasDisciple
+월저 도안,계명,hasDisciple
+월저 도안,계방,hasDisciple
+월저 도안,성원,hasDisciple
+월저 도안,처각,hasDisciple
+월저 도안,각순_1,hasDisciple
+월저 도안,자규,hasDisciple
+월저 도안,신정,hasDisciple
+월저 도안,혜찬,hasDisciple
+월저 도안,나훈,hasDisciple
+월저 도안,도한_1,hasDisciple
+설암 추붕,춘계 낙하,hasDisciple
+설암 추붕,벽허 원조,hasDisciple
+설암 추붕,자응 신화,hasDisciple
+설암 추붕,허정 법종,hasDisciple
+설암 추붕,남악 태우,hasDisciple
+설암 추붕,밀암 포일,hasDisciple
+설암 추붕,일암 정색,hasDisciple
+설암 추붕,환몽 굉활,hasDisciple
+설암 추붕,금파 일영,hasDisciple
+설암 추붕,상월 새봉,hasDisciple
+설암 추붕,해보 서침,hasDisciple
+설암 추붕,소읍 도일,hasDisciple
+설암 추붕,차암 탄휘,hasDisciple
+설암 추붕,성곡 민기,hasDisciple
+설암 추붕,백봉 진현,hasDisciple
+설암 추붕,취봉 지위,hasDisciple
+설암 추붕,하제 지흠,hasDisciple
+설암 추붕,형악 중련,hasDisciple
+설암 추붕,보경 문희,hasDisciple
+설암 추붕,벽암 태영,hasDisciple
+설암 추붕,성주,hasDisciple
+설암 추붕,태원,hasDisciple
+설암 추붕,도휘,hasDisciple
+설암 추붕,윤규,hasDisciple
+설암 추붕,천우_1,hasDisciple
+설암 추붕,희우,hasDisciple
+설암 추붕,삼안,hasDisciple
+설암 추붕,의흠,hasDisciple
+설암 추붕,여흠,hasDisciple
+설암 추붕,능설,hasDisciple
+설암 추붕,혀담,hasDisciple
+설암 추붕,설총_1,hasDisciple
+설암 추붕,처상,hasDisciple
+설암 추붕,혜원,hasDisciple
+설암 추붕,법훈,hasDisciple
+설암 추붕,수겸,hasDisciple
+남악 태우,진곡 재초,hasDisciple
+남악 태우,인곡 응상,hasDisciple
+남악 태우,팔오,hasDisciple
+밀암 포일,곽여 천기,hasDisciple
+춘계 낙하,영명 조정,hasDisciple
+춘계 낙하,회준,hasDisciple
+춘계 낙하,설제,hasDisciple
+춘계 낙하,계징_1,hasDisciple
+영명 조정,환원 계초,hasDisciple
+벽허 원조,영허 성준,hasDisciple
+벽허 원조,태허 세구,hasDisciple
+벽허 원조,현월 양서,hasDisciple
+벽허 원조,봉암 각초,hasDisciple
+벽허 원조,남월 희원,hasDisciple
+벽허 원조,청설 희영,hasDisciple
+벽허 원조,모허 해화,hasDisciple
+벽허 원조,수월 재현,hasDisciple
+벽허 원조,영파 현각,hasDisciple
+벽허 원조,옥파 처견,hasDisciple
+벽허 원조,월송 환우,hasDisciple
+벽허 원조,행곡 위징,hasDisciple
+벽허 원조,밀구 사선,hasDisciple
+벽허 원조,명경 윤흡,hasDisciple
+벽허 원조,송곡 숙영,hasDisciple
+벽허 원조,동파 경연,hasDisciple
+벽허 원조,화월 인원,hasDisciple
+벽허 원조,율곡 윤겸,hasDisciple
+벽허 원조,취봉 지구,hasDisciple
+벽허 원조,성암 능설,hasDisciple
+벽허 원조,백화 찬영_1,hasDisciple
+벽허 원조,원규,hasDisciple
+벽허 원조,도희,hasDisciple
+벽허 원조,성휴,hasDisciple
+벽허 원조,혜우,hasDisciple
+벽허 원조,낭의_1,hasDisciple
+영허 성준,취곡 각행,hasDisciple
+영허 성준,월파 천정,hasDisciple
+영허 성준,월암 사안,hasDisciple
+영허 성준,철운 응삼,hasDisciple
+영허 성준,도암 복환,hasDisciple
+영허 성준,대암 직해,hasDisciple
+영허 성준,월명 거봉,hasDisciple
+영허 성준,청파 조학,hasDisciple
+영허 성준,금파 행우,hasDisciple
+도암 복환,풍악 수혜,hasDisciple
+도암 복환,호봉 체호,hasDisciple
+도암 복환,학봉 영순_1,hasDisciple
+도암 복환,동연 지연,hasDisciple
+도암 복환,청곡 묵관,hasDisciple
+도암 복환,회운 덕활,hasDisciple
+도암 복환,화암 달현,hasDisciple
+도암 복환,남파 덕민,hasDisciple
+도암 복환,한월 유수,hasDisciple
+회운 덕활,우운 정관,hasDisciple
+회운 덕활,제봉 경화,hasDisciple
+회운 덕활,완하 도언,hasDisciple
+회운 덕활,은하 채한,hasDisciple
+회운 덕활,연암 유화,hasDisciple
+회운 덕활,은파 도원,hasDisciple
+회운 덕활,월송 남숙,hasDisciple
+회운 덕활,은계 창원,hasDisciple
+청파 조학,일암 조한,hasDisciple
+금파 행우,사암 채영,hasDisciple
+금파 행우,옥연 덕수,hasDisciple
+금파 행우,한계 성순,hasDisciple
+태허 세구,월허 해연,hasDisciple
+태허 세구,형악 희옥,hasDisciple
+현월 양서,대천 성조,hasDisciple
+현월 양서,은화 학심,hasDisciple
+현월 양서,은수 천위,hasDisciple
+은수 천위,영봉 행일,hasDisciple
+봉암 각초,월곡 석총,hasDisciple
+봉암 각초,노곡 태잠,hasDisciple
+봉암 각초,벽송 일운,hasDisciple
+봉암 각초,정파 상징,hasDisciple
+봉암 각초,통원 향암,hasDisciple
+봉암 각초,청월 혜원,hasDisciple
+봉암 각초,월파 도신,hasDisciple
+봉암 각초,송파 철오,hasDisciple
+봉암 각초,벽파 구익,hasDisciple
+봉암 각초,매화 운희,hasDisciple
+남월 희원,진허 팔관,hasDisciple
+남월 희원,임휴 선명,hasDisciple
+남월 희원,화남 성혜,hasDisciple
+남월 희원,덕암 일웅,hasDisciple
+남월 희원,침파 축영,hasDisciple
+남월 희원,포운 선민,hasDisciple
+남월 희원,파암 일형,hasDisciple
+진허 팔관,진해 성화,hasDisciple
+진허 팔관,광암 인성,hasDisciple
+진허 팔관,보광 서흔,hasDisciple
+진허 팔관,침허 지웅,hasDisciple
+진허 팔관,포운 태원,hasDisciple
+덕암 일웅,보암 낭혜,hasDisciple
+덕암 일웅,청담 호정,hasDisciple
+보암 낭혜,선암 수정,hasDisciple
+보암 낭혜,완성 법행,hasDisciple
+보암 낭혜,양파 취은,hasDisciple
+보암 낭혜,운파 도학,hasDisciple
+보암 낭혜,성월 정선,hasDisciple
+보암 낭혜,보명 지감,hasDisciple
+보암 낭혜,영파 계안,hasDisciple
+보암 낭혜,청암 명심,hasDisciple
+청설 희영,금파 천우,hasDisciple
+청설 희영,환응 법이,hasDisciple
+금파 천우,추월 지원,hasDisciple
+금파 천우,벽해 찬흘,hasDisciple
+금파 천우,화월 치담,hasDisciple
+금파 천우,봉악 초빈,hasDisciple
+환응 법이,해월 보감,hasDisciple
+모허 해화,월하 긍학,hasDisciple
+월하 긍학,향악 의관,hasDisciple
+수월 재현,오성 책관,hasDisciple
+수월 재현,헐성 적행,hasDisciple
+수월 재현,취곡 책담,hasDisciple
+오성 책관,용암 부안,hasDisciple
+용암 부안,능파 광우,hasDisciple
+영파 현각,벽파 계윤,hasDisciple
+자응 신화,벽파 인서,hasDisciple
+자응 신화,옥파 신균,hasDisciple
+자응 신화,청송 각준,hasDisciple
+자응 신화,용담 처상,hasDisciple
+자응 신화,청파 설제,hasDisciple
+자응 신화,은파 자수,hasDisciple
+자응 신화,무우 새방,hasDisciple
+자응 신화,백봉 색원,hasDisciple
+자응 신화,월현 덕청,hasDisciple
+자응 신화,왕양 쌍해,hasDisciple
+자응 신화,추파 정혜,hasDisciple
+자응 신화,월화 세영,hasDisciple
+자응 신화,현월 지선,hasDisciple
+자응 신화,청파 해운,hasDisciple
+벽파 인서,춘곡 성조,hasDisciple
+옥파 신균,적조 육허,hasDisciple
+옥파 신균,백화 여견,hasDisciple
+옥파 신균,적곡 육화,hasDisciple
+옥파 신균,청양 설총,hasDisciple
+옥파 신균,신파 법훈,hasDisciple
+옥파 신균,영암 영잠,hasDisciple
+백화 여견,한월 성봉,hasDisciple
+백화 여견,송월 성총,hasDisciple
+백화 여견,환응 혜원,hasDisciple
+백화 여견,연암 성언,hasDisciple
+백화 여견,함양 성초,hasDisciple
+청송 각준,환허 덕찬,hasDisciple
+청송 각준,남파 육탄,hasDisciple
+청송 각준,삼환 응철,hasDisciple
+청송 각준,나암 세웅,hasDisciple
+청송 각준,향악 혜신,hasDisciple
+청송 각준,용암 승우,hasDisciple
+청송 각준,붕암 성문,hasDisciple
+청송 각준,연파 최선,hasDisciple
+청송 각준,인선,hasDisciple
+환허 덕찬,여두 대인,hasDisciple
+남파 육탄,오암 약봉,hasDisciple
+남파 육탄,화암 경관,hasDisciple
+향악 혜신,월영 대활,hasDisciple
+향악 혜신,죽암 금환,hasDisciple
+향악 혜신,연봉 관성,hasDisciple
+향악 혜신,문봉 정정,hasDisciple
+붕암 성문,취봉 계영,hasDisciple
+붕암 성문,정암 책관,hasDisciple
+붕암 성문,서일,hasDisciple
+용담 처상,벽봉 명변,hasDisciple
+용담 처상,벽연 은찰,hasDisciple
+용담 처상,남허 쾌성,hasDisciple
+백봉 색원,침송 태우,hasDisciple
+백봉 색원,계운 문언,hasDisciple
+침송 태우,보응 월민,hasDisciple
+침송 태우,용계 천익,hasDisciple
+침송 태우,환응 재능,hasDisciple
+청파 설제,몽허 사심,hasDisciple
+청파 설제,혜월 쌍흘,hasDisciple
+청파 설제,지월 초심,hasDisciple
+청파 설제,벽하 체안,hasDisciple
+청파 설제,염파 옥련,hasDisciple
+청파 설제,인월 부특,hasDisciple
+몽허 사심,혼허 장밀,hasDisciple
+추파 정혜,용성 재우,hasDisciple
+추파 정혜,유파 긍우,hasDisciple
+허정 법종,만월 천심,hasDisciple
+허정 법종,석봉 현변,hasDisciple
+허정 법종,황곡 지문,hasDisciple
+허정 법종,학봉 경흠,hasDisciple
+허정 법종,안곡 강흠,hasDisciple
+허정 법종,학송 해명,hasDisciple
+허정 법종,용암 성각,hasDisciple
+허정 법종,중악 태화,hasDisciple
+허정 법종,추암 각성,hasDisciple
+허정 법종,능파 서화,hasDisciple
+허정 법종,백봉 서휘,hasDisciple
+허정 법종,월봉 쌍심,hasDisciple
+허정 법종,양곡 청연,hasDisciple
+허정 법종,월곡 명조,hasDisciple
+허정 법종,정암 초흠,hasDisciple
+허정 법종,화곡 정기,hasDisciple
+석봉 현변,일암 희원,hasDisciple
+석봉 현변,경봉 태옥,hasDisciple
+석봉 현변,월봉 한욱,hasDisciple
+석봉 현변,추월 홍연,hasDisciple
+석봉 현변,목암 위봉,hasDisciple
+석봉 현변,몽월 인준,hasDisciple
+추월 홍연,호영 방택,hasDisciple
+목암 위봉,평파 계담,hasDisciple
+학봉 경흠,인암 원유,hasDisciple
+학봉 경흠,황학 처우,hasDisciple
+황곡 지문,혼허 태형,hasDisciple
+황곡 지문,적조,hasDisciple
+황곡 지문,수흠_2,hasDisciple
+황곡 지문,도헌,hasDisciple
+황곡 지문,성책,hasDisciple
+안곡 강흠,보광 천영,hasDisciple
+안곡 강흠,취진 쾌인,hasDisciple
+안곡 강흠,경진 성천,hasDisciple
+보광 천영,기암 도계,hasDisciple
+중악 태화,중봉 정태,hasDisciple
+중악 태화,흥암 한명,hasDisciple
+중악 태화,동암 육서,hasDisciple
+중봉 정태,은월 승엄,hasDisciple
+중봉 정태,설백 유척,hasDisciple
+정암 초흠,석곡 설웅,hasDisciple
+일암 정색,계음 각향,hasDisciple
+일암 정색,용암 체조,hasDisciple
+일암 정색,대원 무외,hasDisciple
+일암 정색,현진 효청,hasDisciple
+일암 정색,진체 단숙,hasDisciple
+일암 정색,해주 심경,hasDisciple
+일암 정색,오봉 자경,hasDisciple
+일암 정색,성곡 재헌,hasDisciple
+일암 정색,불공 자징,hasDisciple
+일암 정색,해운 후붕,hasDisciple
+계음 각향,수암 해정,hasDisciple
+계음 각향,응암 사우,hasDisciple
+계음 각향,영허 치열,hasDisciple
+용암 체조,홍파 도정,hasDisciple
+용암 체조,문암 성휘,hasDisciple
+용암 체조,봉암 돈욱,hasDisciple
+용암 체조,은파 대활,hasDisciple
+용암 체조,동파 홍민,hasDisciple
+용암 체조,인성 최인,hasDisciple
+대원 무외,수암 탈영,hasDisciple
+대원 무외,경봉 덕균,hasDisciple
+환몽 굉활,덕봉 의휴,hasDisciple
+환몽 굉활,완월 재은,hasDisciple
+환몽 굉활,효월 체인,hasDisciple
+환몽 굉활,환월 삼언,hasDisciple
+환몽 굉활,문원 사침,hasDisciple
+환몽 굉활,삼봉 탄기,hasDisciple
+환몽 굉활,모성 광밀,hasDisciple
+환몽 굉활,벽담 월추,hasDisciple
+환몽 굉활,무염 원준,hasDisciple
+환몽 굉활,득도,hasDisciple
+환몽 굉활,지영_1,hasDisciple
+환몽 굉활,한웅,hasDisciple
+환몽 굉활,백주,hasDisciple
+환몽 굉활,의안,hasDisciple
+환몽 굉활,연백,hasDisciple
+환몽 굉활,정체,hasDisciple
+완월 재은,충허 상우,hasDisciple
+완월 재은,추계 명조,hasDisciple
+완월 재은,포허 선원,hasDisciple
+완월 재은,능허 세웅,hasDisciple
+완월 재은,침허 활희,hasDisciple
+완월 재은,성암 혜감,hasDisciple
+충허 상우,용해 봉일,hasDisciple
+충허 상우,양파 쌍월,hasDisciple
+효월 체인,몽운 한종,hasDisciple
+벽담 월추,영담 성탄_1,hasDisciple
+금파 일영,용암 해화,hasDisciple
+금파 일영,연파 성활,hasDisciple
+금파 일영,무가 귀청,hasDisciple
+금파 일영,낙파 회랭,hasDisciple
+용암 해화,혜월 성련,hasDisciple
+용암 해화,연성 처준,hasDisciple
+용암 해화,두월 묵안,hasDisciple
+용암 해화,화월 인우,hasDisciple
+두월 묵안,벽월 우일,hasDisciple
+두월 묵안,우화 설총,hasDisciple
+두월 묵안,보광 인성,hasDisciple
+두월 묵안,송월 성심,hasDisciple
+상월 새봉,해련 경감,hasDisciple
+상월 새봉,벽파 태진,hasDisciple
+상월 새봉,해허 취여,hasDisciple
+상월 새봉,설월 두오,hasDisciple
+상월 새봉,지월 담정,hasDisciple
+상월 새봉,화곡 섭심,hasDisciple
+상월 새봉,서암 각수,hasDisciple
+상월 새봉,호계 일준,hasDisciple
+상월 새봉,회운 지민,hasDisciple
+상월 새봉,용담 조관,hasDisciple
+상월 새봉,금곡 재안,hasDisciple
+상월 새봉,남곡 경화,hasDisciple
+상월 새봉,강월 각선,hasDisciple
+상월 새봉,해월 원민,hasDisciple
+상월 새봉,영묵 탁준,hasDisciple
+상월 새봉,황곡 우징,hasDisciple
+상월 새봉,흥곡 정안,hasDisciple
+상월 새봉,지월 윤섬,hasDisciple
+상월 새봉,등계 승훈,hasDisciple
+상월 새봉,해월 채문,hasDisciple
+상월 새봉,화월 태숙,hasDisciple
+상월 새봉,보월 축계,hasDisciple
+상월 새봉,운월 숙민,hasDisciple
+상월 새봉,송악 현준,hasDisciple
+상월 새봉,광악 정수,hasDisciple
+상월 새봉,운곡 태인,hasDisciple
+상월 새봉,호구 법련,hasDisciple
+상월 새봉,학암 탄춘,hasDisciple
+상월 새봉,경월 근원,hasDisciple
+상월 새봉,죽암 즉상,hasDisciple
+상월 새봉,환허 승오,hasDisciple
+상월 새봉,운악 명혜,hasDisciple
+상월 새봉,해암 감홍,hasDisciple
+상월 새봉,낙운 최화,hasDisciple
+상월 새봉,정월 처감,hasDisciple
+상월 새봉,봉암 약눌,hasDisciple
+상월 새봉,호은 진찰,hasDisciple
+상월 새봉,연월 서민,hasDisciple
+상월 새봉,용운 명숙,hasDisciple
+설월 두오,학곡 성천,hasDisciple
+설월 두오,중암 모근,hasDisciple
+설월 두오,혜연,hasDisciple
+설월 두오,향운,hasDisciple
+용담 조관,성암 붕운,hasDisciple
+용담 조관,죽암 민휘,hasDisciple
+용담 조관,서봉 탄정,hasDisciple
+용담 조관,동파 정심,hasDisciple
+용담 조관,송파 지영,hasDisciple
+용담 조관,구봉 두백,hasDisciple
+용담 조관,환암 탁계,hasDisciple
+용담 조관,용곡 진한_1,hasDisciple
+용담 조관,계암 만경,hasDisciple
+용담 조관,정암 혜정,hasDisciple
+용담 조관,규암 낭성,hasDisciple
+용담 조관,월곡 탁훈,hasDisciple
+용담 조관,서녕 심열,hasDisciple
+용담 조관,대송 선명,hasDisciple
+용담 조관,남양 탁인,hasDisciple
+용담 조관,화악 극안,hasDisciple
+용담 조관,대암 성우,hasDisciple
+용담 조관,운파 체우,hasDisciple
+용담 조관,용곡 법심,hasDisciple
+용담 조관,천봉 관성,hasDisciple
+용담 조관,혜암 윤장,hasDisciple
+용담 조관,백봉 대령,hasDisciple
+용담 조관,화정 성태,hasDisciple
+용담 조관,연암 선규,hasDisciple
+용담 조관,지홍,hasDisciple
+용담 조관,상암,hasDisciple
+용담 조관,서헌,hasDisciple
+서봉 탄정,성연 유철,hasDisciple
+서봉 탄정,해운 제활,hasDisciple
+서봉 탄정,백련 성오,hasDisciple
+해월 원민,황악 우서,hasDisciple
+해월 원민,해암 정밀,hasDisciple
+학암 탄춘,벽파 의진,hasDisciple
+학암 탄춘,삼악 정인,hasDisciple
+추곡 처호,적조 휴밀,hasDisciple
+적조 휴밀,명우 묘형,hasDisciple
+연파 설형,낙곡 만영,hasDisciple
+성하 연담,관송 천계,hasDisciple
+명진 수일_2,윤계 인해,hasDisciple
+명진 수일_2,지월 지성,hasDisciple
+명진 수일_2,진봉 문성,hasDisciple
+명진 수일_2,와룡 석린,hasDisciple
+명진 수일_2,은곡 행우,hasDisciple
+명진 수일_2,응성 철민,hasDisciple
+명진 수일_2,취은 사인,hasDisciple
+심선 대핵,백하 덕린,hasDisciple
+천허 선웅,용암 의량,hasDisciple
+천허 선웅,정취 신현,hasDisciple
+천허 선웅,보경 명찰,hasDisciple
+천허 선웅,보봉 탄핵,hasDisciple
+천허 선웅,무염 정열,hasDisciple
+천허 선웅,천화 승변,hasDisciple
+천허 선웅,운성 축종,hasDisciple
+천허 선웅,운암 대잠,hasDisciple
+보봉 탄핵,연파 묘유,hasDisciple
+보봉 탄핵,영해 채흘,hasDisciple
+월암 진수,월영 해즙,hasDisciple
+월암 진수,양연 석인,hasDisciple
+월암 진수,용파 정징,hasDisciple
+월암 진수,설송 인성,hasDisciple
+월암 진수,해곡 지선,hasDisciple
+월암 진수,은파 혜진,hasDisciple
+월암 진수,송파 오서,hasDisciple
+월영 해즙,송암 쾌봉,hasDisciple
+양연 석인,학송 해선,hasDisciple
+은파 혜진,금파 원준_1,hasDisciple
+용암 대청,용악 원변,hasDisciple
+용악 원변,은곡 우정,hasDisciple
+호암 금하,용암 지변,hasDisciple
+호암 금하,증암 보각,hasDisciple
+호암 금하,인곡 등정,hasDisciple
+증암 보각,월성 의학,hasDisciple
+남양 탁인,화봉 탄민,hasDisciple
+남양 탁인,흥운 탄성,hasDisciple
+남양 탁인,운봉 성윤,hasDisciple
+진곡 재초,철암 행언_1,hasDisciple
+진곡 재초,월성 극규,hasDisciple
+진곡 재초,응파 임활,hasDisciple
+월담 설제,환성 지안,hasDisciple
+월담 설제,금봉 지점,hasDisciple
+월담 설제,현은 형오,hasDisciple
+월담 설제,청하 삼인,hasDisciple
+월담 설제,모월 청일,hasDisciple
+월담 설제,일암 만회,hasDisciple
+월담 설제,월파 개혜,hasDisciple
+월담 설제,한영 만기,hasDisciple
+월담 설제,송우 성초,hasDisciple
+월담 설제,일파 치호,hasDisciple
+월담 설제,무하 백규,hasDisciple
+월담 설제,만화 천변,hasDisciple
+월담 설제,월허 청제,hasDisciple
+월담 설제,함벽 청해,hasDisciple
+월담 설제,반곡 취전,hasDisciple
+월담 설제,벽천 찰평,hasDisciple
+월담 설제,만곡 성천,hasDisciple
+월담 설제,허주 각항,hasDisciple
+월담 설제,석암 영규,hasDisciple
+월담 설제,무위 삼안,hasDisciple
+월담 설제,금계 각원,hasDisciple
+월담 설제,경문,hasDisciple
+월담 설제,인택,hasDisciple
+월담 설제,행밀,hasDisciple
+월담 설제,시습,hasDisciple
+월담 설제,경엄,hasDisciple
+월담 설제,설총_2,hasDisciple
+월담 설제,혜민,hasDisciple
+월담 설제,총인,hasDisciple
+월담 설제,초원,hasDisciple
+월담 설제,계헌,hasDisciple
+월담 설제,사찰,hasDisciple
+환성 지안,취진 처림,hasDisciple
+환성 지안,목은 수정,hasDisciple
+환성 지안,월화 뇌진,hasDisciple
+환성 지안,설송 연초,hasDisciple
+환성 지안,호암 체정,hasDisciple
+환성 지안,금계 원우,hasDisciple
+환성 지안,함월 해원,hasDisciple
+환성 지안,용암 신감,hasDisciple
+환성 지안,계봉 혜정,hasDisciple
+환성 지안,정월 회한,hasDisciple
+환성 지안,화월 성눌,hasDisciple
+환성 지안,혜암 준안,hasDisciple
+환성 지안,환주 취밀,hasDisciple
+환성 지안,와운 신혜,hasDisciple
+환성 지안,청하 축탄,hasDisciple
+환성 지안,포월 초민,hasDisciple
+환성 지안,월암 혜능,hasDisciple
+환성 지안,용암 증숙,hasDisciple
+환성 지안,우송 회인,hasDisciple
+환성 지안,연봉 축연,hasDisciple
+환성 지안,계암 늑성,hasDisciple
+환성 지안,한월 총안,hasDisciple
+환성 지안,한매 대활,hasDisciple
+환성 지안,상월 추정,hasDisciple
+환성 지안,월곡 필한,hasDisciple
+환성 지안,한영 성매,hasDisciple
+환성 지안,완월 초운,hasDisciple
+환성 지안,화봉 태호,hasDisciple
+환성 지안,백련 명축,hasDisciple
+환성 지안,형봉 초규,hasDisciple
+환성 지안,정암 회숙_1,hasDisciple
+환성 지안,천봉 설후,hasDisciple
+환성 지안,정파 굉혜,hasDisciple
+환성 지안,문곡 성철,hasDisciple
+환성 지안,설월 도환,hasDisciple
+환성 지안,설봉 육환,hasDisciple
+환성 지안,양곡 의건,hasDisciple
+환성 지안,송담 홍의,hasDisciple
+환성 지안,아림 응찬,hasDisciple
+환성 지안,설암 호연,hasDisciple
+환성 지안,취월 학영,hasDisciple
+취진 처림,경성,hasDisciple
+취진 처림,인해,hasDisciple
+목은 수정,계허 설심,hasDisciple
+목은 수정,취월 묘경,hasDisciple
+목은 수정,고한 선익,hasDisciple
+월화 뇌진,서암 인한,hasDisciple
+월화 뇌진,취암 혜식,hasDisciple
+월화 뇌진,벽봉 도붕,hasDisciple
+월화 뇌진,죽암 광혜,hasDisciple
+월화 뇌진,재정_1,hasDisciple
+계봉 혜정,벽허 찬언,hasDisciple
+계봉 혜정,한월 이훈,hasDisciple
+계봉 혜정,환해 채빈,hasDisciple
+계봉 혜정,월곡 상총,hasDisciple
+계봉 혜정,송담 복령,hasDisciple
+정월 회한,식암 여건,hasDisciple
+화월 성눌,월성 치웅,hasDisciple
+화월 성눌,계암 도인,hasDisciple
+화월 성눌,동암 태유_1,hasDisciple
+화월 성눌,동원 도경,hasDisciple
+화월 성눌,나운 거하,hasDisciple
+화월 성눌,영호 각화,hasDisciple
+화월 성눌,환암 사혜,hasDisciple
+화월 성눌,계운 시한,hasDisciple
+화월 성눌,송월 옥정,hasDisciple
+화월 성눌,혼처 탄경,hasDisciple
+화월 성눌,환허 계정,hasDisciple
+화월 성눌,몽허 광회,hasDisciple
+화월 성눌,낙서 인현,hasDisciple
+화월 성눌,서암 홍우,hasDisciple
+화월 성눌,중암 구익,hasDisciple
+화월 성눌,곡우 국구,hasDisciple
+화월 성눌,몽암 의인,hasDisciple
+화월 성눌,회운 대균,hasDisciple
+화월 성눌,화담 광일,hasDisciple
+화월 성눌,연곡 대위,hasDisciple
+화월 성눌,낙봉 신균,hasDisciple
+화월 성눌,대운 우평,hasDisciple
+화월 성눌,낭의_2,hasDisciple
+화월 성눌,삼웅,hasDisciple
+환주 취밀,지월 등적,hasDisciple
+환주 취밀,월성 주초,hasDisciple
+환주 취밀,유문_1,hasDisciple
+청하 축탄,영암 천린,hasDisciple
+청하 축탄,덕장,hasDisciple
+설송 연초,정암 회숙_2,hasDisciple
+설송 연초,화봉 여진,hasDisciple
+설송 연초,우월 상명,hasDisciple
+설송 연초,퇴암 자여,hasDisciple
+설송 연초,취운 국명,hasDisciple
+설송 연초,화산 영명,hasDisciple
+설송 연초,규산 명학,hasDisciple
+설송 연초,화악 청인,hasDisciple
+설송 연초,옥봉 선감,hasDisciple
+설송 연초,진계 신서,hasDisciple
+설송 연초,학봉 석관,hasDisciple
+설송 연초,동봉 채경,hasDisciple
+설송 연초,낙파 영오,hasDisciple
+설송 연초,오암 묘엄,hasDisciple
+설송 연초,응암 희유,hasDisciple
+설송 연초,동파 탄학,hasDisciple
+설송 연초,태허 남붕,hasDisciple
+설송 연초,우암 삼학,hasDisciple
+설송 연초,벽파 처우,hasDisciple
+설송 연초,설담 체붕,hasDisciple
+설송 연초,송파 자안,hasDisciple
+설송 연초,벽파 법천,hasDisciple
+설송 연초,호연 관혜,hasDisciple
+설송 연초,동곡 홍준,hasDisciple
+설송 연초,동악 우일,hasDisciple
+설송 연초,용담 채붕,hasDisciple
+우월 상명,해암 명현,hasDisciple
+규산 명학,관봉 수언,hasDisciple
+퇴암 자여,자암 순현,hasDisciple
+화악 청인,달원,hasDisciple
+진계 신서,대연 관영,hasDisciple
+진계 신서,진허 모우,hasDisciple
+진계 신서,벽허 담윤,hasDisciple
+학봉 석관,청파 의정,hasDisciple
+학봉 석관,낙곡 존학,hasDisciple
+학봉 석관,계월 약혜,hasDisciple
+학봉 석관,주봉 능각,hasDisciple
+학봉 석관,월파 정윤,hasDisciple
+학봉 석관,응봉 선각,hasDisciple
+학봉 석관,송파 찬령,hasDisciple
+학봉 석관,운파 포학,hasDisciple
+학봉 석관,대활,hasDisciple
+동악 우일,월암 홍신,hasDisciple
+벽파 처우,월암 취릉,hasDisciple
+태허 남붕,진봉 평해,hasDisciple
+태허 남붕,월송 근선,hasDisciple
+태허 남붕,해성 원성,hasDisciple
+태허 남붕,해암 사일,hasDisciple
+태허 남붕,운허 새안,hasDisciple
+태허 남붕,도봉_1,hasDisciple
+태허 남붕,유문_2,hasDisciple
+태허 남붕,태운,hasDisciple
+태허 남붕,대일,hasDisciple
+태허 남붕,임기,hasDisciple
+낙파 영오,증암 자은,hasDisciple
+낙파 영오,해황 용준,hasDisciple
+낙파 영오,치기,hasDisciple
+동파 탄학,봉암 진문,hasDisciple
+동파 탄학,정봉 정우,hasDisciple
+동파 탄학,학송 한영,hasDisciple
+동파 탄학,개곡 낭월,hasDisciple
+응암 희유,죽암 조감,hasDisciple
+응암 희유,운파 육환,hasDisciple
+응암 희유,경파 경심,hasDisciple
+응암 희유,우월 운권,hasDisciple
+응암 희유,월송 선행,hasDisciple
+응암 희유,오봉 성화,hasDisciple
+응암 희유,영파 원감,hasDisciple
+응암 희유,밀암 덕수,hasDisciple
+호암 체정,연해 광열,hasDisciple
+호암 체정,만화 원오,hasDisciple
+호암 체정,풍악 보인,hasDisciple
+호암 체정,청봉 거안,hasDisciple
+호암 체정,영곡 영우,hasDisciple
+호암 체정,서운 시연,hasDisciple
+호암 체정,설파 상언,hasDisciple
+호암 체정,용파 도주,hasDisciple
+호암 체정,연담 유일,hasDisciple
+호암 체정,독락 응한,hasDisciple
+호암 체정,구암 삼희,hasDisciple
+호암 체정,월곡 취활,hasDisciple
+호암 체정,예봉 사제,hasDisciple
+호암 체정,성적 의현,hasDisciple
+호암 체정,백파 간기,hasDisciple
+호암 체정,가암 성준,hasDisciple
+호암 체정,해암 신초,hasDisciple
+호암 체정,무봉 오한,hasDisciple
+호암 체정,율암 치웅,hasDisciple
+호암 체정,금곡 활붕,hasDisciple
+호암 체정,운암 우관,hasDisciple
+호암 체정,화곡 조택,hasDisciple
+호암 체정,도봉 돈수,hasDisciple
+호암 체정,완허 성일,hasDisciple
+호암 체정,영묵 탄기,hasDisciple
+호암 체정,동곡 득주,hasDisciple
+호암 체정,금계 덕추,hasDisciple
+호암 체정,수월 맹활,hasDisciple
+호암 체정,매곡 책영,hasDisciple
+호암 체정,주파 비화,hasDisciple
+호암 체정,영해 비운,hasDisciple
+호암 체정,섭경,hasDisciple
+연해 광열,진파 문밀,hasDisciple
+연해 광열,화봉 찬기,hasDisciple
+연해 광열,금봉 채식,hasDisciple
+연해 광열,대봉 견명,hasDisciple
+연해 광열,취암 유명,hasDisciple
+연해 광열,영파 징우,hasDisciple
+만화 원오,명암 등월,hasDisciple
+만화 원오,화악 성해,hasDisciple
+만화 원오,남파 윤구,hasDisciple
+만화 원오,지월 정희,hasDisciple
+만화 원오,응성 필훈,hasDisciple
+만화 원오,오파 찰해,hasDisciple
+만화 원오,벽파 찰관,hasDisciple
+만화 원오,숙암 필웅,hasDisciple
+풍악 보인,한운 쾌영,hasDisciple
+풍악 보인,취월 해주,hasDisciple
+풍악 보인,송암 의천,hasDisciple
+풍악 보인,영월 승환,hasDisciple
+풍악 보인,동악 진의,hasDisciple
+풍악 보인,침계 신수,hasDisciple
+풍악 보인,벽홍 우태,hasDisciple
+풍악 보인,문곡 유경,hasDisciple
+풍악 보인,춘곡 현원,hasDisciple
+풍악 보인,청계 민형,hasDisciple
+청봉 거안,금봉 덕홍,hasDisciple
+청봉 거안,와암 굉진,hasDisciple
+청봉 거안,동파 붕관,hasDisciple
+청봉 거안,능파 선익,hasDisciple
+청봉 거안,항몽 탁연,hasDisciple
+청봉 거안,영월 선우,hasDisciple
+영곡 영우,회은 달현,hasDisciple
+영곡 영우,금봉 지환,hasDisciple
+영곡 영우,봉암 자한,hasDisciple
+영곡 영우,형봉 경옥,hasDisciple
+영곡 영우,수월 민관,hasDisciple
+영곡 영우,덕양,hasDisciple
+설파 상언,계운 홍척,hasDisciple
+설파 상언,용악 성우,hasDisciple
+설파 상언,환허 처화,hasDisciple
+설파 상언,춘계 진화,hasDisciple
+설파 상언,정암 경한,hasDisciple
+설파 상언,퇴암 태관_1,hasDisciple
+설파 상언,해암 신활,hasDisciple
+설파 상언,연암 영해,hasDisciple
+설파 상언,제봉 성연,hasDisciple
+설파 상언,남화 성탁,hasDisciple
+설파 상언,이암 효총,hasDisciple
+설파 상언,낭송 유화,hasDisciple
+설파 상언,경암 태성,hasDisciple
+설파 상언,경파 유백,hasDisciple
+설파 상언,환암 일성,hasDisciple
+설파 상언,영운 계윤,hasDisciple
+설파 상언,양암 탁현,hasDisciple
+설파 상언,둔암 도언,hasDisciple
+설파 상언,옥민,hasDisciple
+설파 상언,경오,hasDisciple
+설파 상언,가징,hasDisciple
+설파 상언,기영,hasDisciple
+계운 홍척,남월 계화,hasDisciple
+계운 홍척,추월 어공,hasDisciple
+계운 홍척,관혜,hasDisciple
+계운 홍척,재정_2,hasDisciple
+계운 홍척,자영,hasDisciple
+서운 시연,서암 행정,hasDisciple
+서운 시연,은암 성한,hasDisciple
+서운 시연,홍파 대유,hasDisciple
+서운 시연,백파 기성,hasDisciple
+서운 시연,태화 윤언,hasDisciple
+용파 도주,월파 태관,hasDisciple
+용파 도주,취봉 성붕,hasDisciple
+용파 도주,도암 일오,hasDisciple
+용파 도주,율곡 희연,hasDisciple
+용파 도주,우암 성혜,hasDisciple
+용파 도주,운계 성순,hasDisciple
+용파 도주,능허 처구,hasDisciple
+연담 유일,낭연 성혜,hasDisciple
+연담 유일,환여,hasDisciple
+금계 원우,정암 신수,hasDisciple
+금계 원우,해운 명붕,hasDisciple
+금계 원우,설파 태일,hasDisciple
+금계 원우,서악 자운,hasDisciple
+금계 원우,춘파 상운,hasDisciple
+금계 원우,백하 찬명,hasDisciple
+금계 원우,벽하 지탄,hasDisciple
+금계 원우,반암 성각,hasDisciple
+금계 원우,영파 탄연,hasDisciple
+금계 원우,백월 보인,hasDisciple
+금계 원우,함월 수헌,hasDisciple
+금계 원우,청파 혜원,hasDisciple
+춘파 상운,신계 취성,hasDisciple
+춘파 상운,금하 광훈,hasDisciple
+춘파 상운,서봉 명색,hasDisciple
+벽하 지탄,혼성 정안,hasDisciple
+벽하 지탄,대연,hasDisciple
+영파 탄연,정암 환총,hasDisciple
+영파 탄연,취관,hasDisciple
+청파 혜원,쌍봉 처한,hasDisciple
+청파 혜원,청봉 체경,hasDisciple
+청파 혜원,태밀,hasDisciple
+청파 혜원,보헌,hasDisciple
+청파 혜원,탁령,hasDisciple
+청파 혜원,긍현,hasDisciple
+청파 혜원,채옥,hasDisciple
+함월 해원,학파 육창,hasDisciple
+함월 해원,영송 조인,hasDisciple
+함월 해원,취송 명혜,hasDisciple
+함월 해원,완월 궤홍,hasDisciple
+함월 해원,적주 범선,hasDisciple
+함월 해원,평원 굉혜,hasDisciple
+함월 해원,한계 태잠,hasDisciple
+함월 해원,연곡 위하,hasDisciple
+함월 해원,남명 화붕,hasDisciple
+함월 해원,송담 서현,hasDisciple
+함월 해원,풍계 궤승,hasDisciple
+함월 해원,운암 희정,hasDisciple
+함월 해원,낙봉 추유,hasDisciple
+함월 해원,월영 체안,hasDisciple
+함월 해원,백성 운추,hasDisciple
+함월 해원,취운 성안,hasDisciple
+함월 해원,영파 성규,hasDisciple
+함월 해원,계운 찬조,hasDisciple
+함월 해원,월송 찬천,hasDisciple
+함월 해원,용성 성해,hasDisciple
+함월 해원,서암 담휘,hasDisciple
+함월 해원,평봉 자희,hasDisciple
+함월 해원,춘계 체징,hasDisciple
+함월 해원,계암 성혜,hasDisciple
+학파 육창,남곡 혜붕,hasDisciple
+영송 조인,학암 처헌,hasDisciple
+영송 조인,학월 수일,hasDisciple
+영송 조인,한송 법헌,hasDisciple
+영송 조인,춘명 천식,hasDisciple
+영송 조인,보봉 법명,hasDisciple
+영송 조인,적성 신안,hasDisciple
+영송 조인,형담 보환,hasDisciple
+영송 조인,용주 도관,hasDisciple
+연곡 위하,학성 민균,hasDisciple
+연곡 위하,학송 수찰,hasDisciple
+취송 명혜,금파 홍책,hasDisciple
+취송 명혜,송음 핵철,hasDisciple
+완월 궤홍,설봉 핵련,hasDisciple
+완월 궤홍,동계 설취,hasDisciple
+완월 궤홍,정파 도활,hasDisciple
+완월 궤홍,쌍주 대인,hasDisciple
+완월 궤홍,환봉 도각,hasDisciple
+완월 궤홍,풍운 색보,hasDisciple
+한계 태잠,서암 축밀,hasDisciple
+한계 태잠,풍파 향읍,hasDisciple
+한계 태잠,용파 설징,hasDisciple
+평원 굉혜,풍곡 치진,hasDisciple
+평원 굉혜,쌍봉 치준,hasDisciple
+한송 법헌,구곡 극함,hasDisciple
+한송 법헌,성곡 월담,hasDisciple
+한송 법헌,취봉 초겸,hasDisciple
+한송 법헌,구월 간잠,hasDisciple
+한송 법헌,쌍곡 월형,hasDisciple
+적주 범선,송파 처휘,hasDisciple
+적주 범선,용곡 사선,hasDisciple
+용암 신감,대암 국탄,hasDisciple
+용암 신감,성봉 도연,hasDisciple
+용암 신감,능운 일종,hasDisciple
+용암 신감,청봉 처한,hasDisciple
+용암 신감,탁옥 계주,hasDisciple
+용암 신감,백월 운한,hasDisciple
+용암 신감,명곡 신눌,hasDisciple
+대암 국탄,무하 옥명,hasDisciple
+대암 국탄,회암 나식,hasDisciple
+대암 국탄,호암 귀은,hasDisciple
+대암 국탄,벽오 삼성,hasDisciple
+대암 국탄,나명 전령,hasDisciple
+대암 국탄,도의,hasDisciple
+대암 국탄,국현,hasDisciple
+대암 국탄,처림,hasDisciple
+무하 옥명,호계 효헌,hasDisciple
+무하 옥명,율봉 상운,hasDisciple
+무하 옥명,응암 성하,hasDisciple
+호계 효헌,월파 달희,hasDisciple
+호계 효헌,치휴,hasDisciple
+회암 나식,영곡 천학,hasDisciple
+회암 나식,국해,hasDisciple
+회암 나식,일엽,hasDisciple
+영곡 천학,대봉 성화,hasDisciple
+성봉 도연,벽허 명찬,hasDisciple
+성봉 도연,회민,hasDisciple
+벽허 명찬,취암 성원,hasDisciple
+벽허 명찬,취림 증화,hasDisciple
+벽허 명찬,동운 최유,hasDisciple
+벽허 명찬,백운 지한,hasDisciple
+능운 일종,서파 무현,hasDisciple
+청봉 처한,봉성 치한,hasDisciple
+월암 혜능,화계 석련,hasDisciple
+월암 혜능,벽허 일탄,hasDisciple
+월암 혜능,은파 정연,hasDisciple
+월암 혜능,영파 원명,hasDisciple
+월암 혜능,청악 해안,hasDisciple
+월암 혜능,운화 조안,hasDisciple
+화계 석련,인파 숙영,hasDisciple
+벽허 일탄,진허 재심,hasDisciple
+벽허 일탄,용곡 진한_2,hasDisciple
+와운 신혜,대봉 지연,hasDisciple
+와운 신혜,봉암 관정,hasDisciple
+와운 신혜,긍암 관령,hasDisciple
+와운 신혜,송월 우엽,hasDisciple
+와운 신혜,단하 쾌봉,hasDisciple
+와운 신혜,오월 성봉,hasDisciple
+와운 신혜,눌암 석탄,hasDisciple
+와운 신혜,추담 민순,hasDisciple
+와운 신혜,용계 쾌심,hasDisciple
+와운 신혜,제월 삼수,hasDisciple
+와운 신혜,용파 성오,hasDisciple
+와운 신혜,한암 상국,hasDisciple
+와운 신혜,경암 천축,hasDisciple
+와운 신혜,해월 홍책,hasDisciple
+포월 초민,송매 성원,hasDisciple
+포월 초민,영월 응진,hasDisciple
+포월 초민,제월 유형,hasDisciple
+포월 초민,능파 인신,hasDisciple
+송매 성원,쌍운 금화,hasDisciple
+송매 성원,응암 인형,hasDisciple
+송매 성원,낙봉 성해,hasDisciple
+쌍운 금화,환응 담숙,hasDisciple
+쌍운 금화,구암 위성,hasDisciple
+쌍운 금화,남악 영오,hasDisciple
+쌍운 금화,대운 총활,hasDisciple
+쌍운 금화,채붕,hasDisciple
+쌍운 금화,성능,hasDisciple
+쌍운 금화,원우,hasDisciple
+쌍운 금화,준진,hasDisciple
+쌍운 금화,위각,hasDisciple
+응암 인형,충허 지책,hasDisciple
+영월 응진,계월 석민,hasDisciple
+영월 응진,설봉 사욱,hasDisciple
+영월 응진,야운 시성,hasDisciple
+설봉 사욱,월암 지한,hasDisciple
+야운 시성,모은 대유,hasDisciple
+야운 시성,완허 혼각,hasDisciple
+야운 시성,운허 붕우,hasDisciple
+용암 증숙,송월 최기,hasDisciple
+용암 증숙,품암 신징,hasDisciple
+용암 증숙,지봉 수여,hasDisciple
+우송 회인,관월 처경,hasDisciple
+우송 회인,명서,hasDisciple
+우송 회인,덕선,hasDisciple
+운암 우관,설월 의일,hasDisciple
+운암 우관,화월 승회,hasDisciple
+도봉 돈수,해암 낙성,hasDisciple
+도봉 돈수,송파 운화,hasDisciple
+도봉 돈수,성월 약징,hasDisciple
+도봉 돈수,천진 달성,hasDisciple
+도봉 돈수,응봉 영우,hasDisciple
+현은 형오,홍파 인형,hasDisciple
+현은 형오,반운 법행,hasDisciple
+현은 형오,청봉 광름,hasDisciple
+현은 형오,월암 시준,hasDisciple
+현은 형오,월봉 탄매,hasDisciple
+현은 형오,무주 지선,hasDisciple
+현은 형오,회은 청일,hasDisciple
+홍파 인형,월영 대찰,hasDisciple
+홍파 인형,벽운 상현,hasDisciple
+홍파 인형,송월 극환,hasDisciple
+홍파 인형,취암 인매,hasDisciple
+홍파 인형,환월 처준,hasDisciple
+월영 대찰,성암 행름,hasDisciple
+월영 대찰,용계 천준,hasDisciple
+월영 대찰,덕진 회연,hasDisciple
+월영 대찰,계암 금화,hasDisciple
+월영 대찰,운한 긍문,hasDisciple
+월영 대찰,서화 태능,hasDisciple
+월영 대찰,태익,hasDisciple
+월영 대찰,최열,hasDisciple
+월영 대찰,채심,hasDisciple
+월영 대찰,법일,hasDisciple
+성암 행름,용암 쾌징,hasDisciple
+성암 행름,한성 눌제,hasDisciple
+성암 행름,용파 궤평,hasDisciple
+성암 행름,성활,hasDisciple
+성암 행름,사운,hasDisciple
+성암 행름,영오,hasDisciple
+성암 행름,새언,hasDisciple
+성암 행름,쾌혜,hasDisciple
+취암 인매,홍성,hasDisciple
+환월 처준,화월 쾌현,hasDisciple
+환월 처준,민규,hasDisciple
+환월 처준,지휘_1,hasDisciple
+반운 법행,쌍봉 사운,hasDisciple
+반운 법행,선월 혜기,hasDisciple
+반운 법행,계봉 성기,hasDisciple
+월암 시준,전월 처종,hasDisciple
+월암 시준,용암 굉윤,hasDisciple
+월암 시준,재훈,hasDisciple
+월암 시준,양선,hasDisciple
+청하 삼인,청원 처윤,hasDisciple
+청하 삼인,기학 두책,hasDisciple
+청하 삼인,보월 한웅,hasDisciple
+청하 삼인,우화 각총_2,hasDisciple
+청하 삼인,봉암 묘심,hasDisciple
+청하 삼인,취암 승혜,hasDisciple
+청하 삼인,구암 문신,hasDisciple
+기학 두책,묘색,hasDisciple
+기학 두책,성늑,hasDisciple
+기학 두책,초우,hasDisciple
+보월 한웅,연곡 선수,hasDisciple
+보월 한웅,영곡 인종,hasDisciple
+보월 한웅,중암 쾌붕,hasDisciple
+연곡 선수,낙암 유신,hasDisciple
+연곡 선수,운봉 치간,hasDisciple
+연곡 선수,묵운 행화,hasDisciple
+우화 각총_2,우용 처일,hasDisciple
+우화 각총_2,형암 설옥,hasDisciple
+모월 청일,월명 두찰,hasDisciple
+모월 청일,영월 옥균,hasDisciple
+모월 청일,성암 탁흘,hasDisciple
+모월 청일,월응 인변,hasDisciple
+모월 청일,용암 성란,hasDisciple
+모월 청일,귀성 보진,hasDisciple
+모월 청일,백련 지흠,hasDisciple
+모월 청일,응진,hasDisciple
+영월 옥균,벽파 연의,hasDisciple
+영월 옥균,환송 추계,hasDisciple
+영월 옥균,월파 찬경,hasDisciple
+영월 옥균,계월 학초,hasDisciple
+환송 추계,완월 여한,hasDisciple
+환송 추계,정월 극관,hasDisciple
+환송 추계,극정,hasDisciple
+정월 극관,용암 상묵,hasDisciple
+성암 탁흘,부암 치오,hasDisciple
+일암 만회,해연 선잠,hasDisciple
+일암 만회,진영,hasDisciple
+월파 개혜,월허 태건,hasDisciple
+월파 개혜,월하 영온,hasDisciple
+월허 태건,황암 덕린,hasDisciple
+월허 태건,사월 찰임,hasDisciple
+월허 태건,허명 원주,hasDisciple
+월허 태건,혈담 구심,hasDisciple
+한영 만기,심월 성철,hasDisciple
+한영 만기,호월 학찬,hasDisciple
+한영 만기,현주 수정,hasDisciple
+심월 성철,송암 우활,hasDisciple
+송우 성초,학곡 도숙,hasDisciple
+송우 성초,설화 각선,hasDisciple
+설화 각선,학붕,hasDisciple
+기영 서운,추영 계화,hasDisciple
+영허 찬영,광안,hasDisciple
+송계 원휘,성륵,hasDisciple
+송계 원휘,금화,hasDisciple
+송원 풍열,설명,hasDisciple
+송원 풍열,성화,hasDisciple
+추계 삼인,일환,hasDisciple
+추계 삼인,각총,hasDisciple
+적조 운밀,취현,hasDisciple
+적조 운밀,정영 행습,hasDisciple
+풍계 명찰,동빈 문일,hasDisciple
+풍계 명찰,동파 홍해,hasDisciple
+동빈 문일,능허 우정,hasDisciple
+동파 홍해,영담 낭규,hasDisciple
+설봉 자징,현파 청변,hasDisciple
+설봉 자징,무염 정심,hasDisciple
+설봉 자징,축파 무준,hasDisciple
+설봉 자징,현하 쌍변,hasDisciple
+설봉 자징,현허 지익,hasDisciple
+설봉 자징,취봉 도심,hasDisciple
+설봉 자징,몽월 치웅,hasDisciple
+설봉 자징,진정 자익,hasDisciple
+설봉 자징,회운 해현,hasDisciple
+설봉 자징,계묵,hasDisciple
+설봉 자징,예빈,hasDisciple
+설봉 자징,변훈,hasDisciple
+설봉 자징,설민,hasDisciple
+설봉 자징,영서,hasDisciple
+설봉 자징,설순,hasDisciple
+설봉 자징,청휘,hasDisciple
+설봉 자징,방인_2,hasDisciple
+설봉 자징,인허,hasDisciple
+현파 청변,백운 징익,hasDisciple
+무염 정심,백련 혜원,hasDisciple
+무염 정심,찰능,hasDisciple
+무염 정심,돈율,hasDisciple
+백련 혜원,용파 채붕,hasDisciple
+백련 혜원,관곡 선기,hasDisciple
+백련 혜원,설담 영율,hasDisciple
+백련 혜원,명파 능열,hasDisciple
+백련 혜원,수암 위한,hasDisciple
+백련 혜원,담연 숙해,hasDisciple
+용파 채붕,춘봉 일징,hasDisciple
+관곡 선기,한암 도하,hasDisciple
+관곡 선기,금곡 의청,hasDisciple
+관곡 선기,보봉 도원,hasDisciple
+관곡 선기,천곡 지눌,hasDisciple
+관곡 선기,호월 천균,hasDisciple
+관곡 선기,찬규,hasDisciple
+한암 도하,영암 법인,hasDisciple
+한암 도하,백하 채류,hasDisciple
+한암 도하,백영 승변,hasDisciple
+금곡 의청,학봉 묘휘,hasDisciple
+보봉 도원,풍암 초암,hasDisciple
+설담 영율,영허 월계,hasDisciple
+설담 영율,설월 각관,hasDisciple
+설담 영율,용화 종교,hasDisciple
+설담 영율,중암 방밀,hasDisciple
+설담 영율,용암 대희,hasDisciple
+설담 영율,청파 해인,hasDisciple
+설담 영율,환암 처훈,hasDisciple
+설담 영율,연곡 상책,hasDisciple
+설담 영율,송암 축활,hasDisciple
+설담 영율,경송 명준,hasDisciple
+설담 영율,밀암 옥겸,hasDisciple
+설담 영율,송악 도흠,hasDisciple
+설담 영율,조순,hasDisciple
+영허 월계,청암 홀한,hasDisciple
+설월 각관,제월 보인,hasDisciple
+용화 종교,운곡 벽총,hasDisciple
+용화 종교,방섭,hasDisciple
+중암 방밀,동악 체휘,hasDisciple
+중암 방밀,찬균,hasDisciple
+중암 방밀,쾌웅,hasDisciple
+용암 대희,서장,hasDisciple
+용암 대희,서옥,hasDisciple
+명파 능열,의정_1,hasDisciple
+명파 능열,새민,hasDisciple
+명파 능열,죽념,hasDisciple
+축파 무준,진파 해철,hasDisciple
+축파 무준,설곡 대윤,hasDisciple
+축파 무준,영파 초훈,hasDisciple
+축파 무준,진정,hasDisciple
+진파 해철,취암 지습,hasDisciple
+진파 해철,월파 법륜,hasDisciple
+진파 해철,청송 청해,hasDisciple
+진파 해철,기곡 취문,hasDisciple
+진파 해철,원곡 옥책,hasDisciple
+진파 해철,설하 진경,hasDisciple
+진파 해철,쌍호 문욱,hasDisciple
+진파 해철,오환 영제,hasDisciple
+진파 해철,허월 각준,hasDisciple
+진파 해철,백암 태윤,hasDisciple
+진파 해철,용곡 상현,hasDisciple
+취암 지습,품암 태암,hasDisciple
+취암 지습,송월 계인,hasDisciple
+취암 지습,설월 영준,hasDisciple
+현하 쌍변,청소 지홍,hasDisciple
+현하 쌍변,무구 보정,hasDisciple
+현하 쌍변,묘연,hasDisciple
+현하 쌍변,덕린,hasDisciple
+현하 쌍변,천준,hasDisciple
+현하 쌍변,쌍혜_1,hasDisciple
+청소 지홍,율곡 신화,hasDisciple
+청소 지홍,보형,hasDisciple
+청소 지홍,운변,hasDisciple
+현허 지익,금봉 해혜,hasDisciple
+현허 지익,도남 상붕,hasDisciple
+현허 지익,지월 취우,hasDisciple
+현허 지익,동운 체화,hasDisciple
+금봉 해혜,송파 광초,hasDisciple
+금봉 해혜,화악 광흡,hasDisciple
+화악 광흡,용봉 쾌언,hasDisciple
+청송 도정,완허 각령,hasDisciple
+청송 도정,은월 우첨,hasDisciple
+청송 도정,보월 태웅,hasDisciple
+청송 도정,각린,hasDisciple
+청송 도정,금추_1,hasDisciple
+은월 우첨,백염 성우,hasDisciple
+은월 우첨,풍계 해숙,hasDisciple
+은월 우첨,제허 보익,hasDisciple
+은월 우첨,보성 원윤,hasDisciple
+은월 우첨,화남 교찰,hasDisciple
+은월 우첨,태허 원조,hasDisciple
+은월 우첨,허적 태한,hasDisciple
+은월 우첨,화정 책주,hasDisciple
+은월 우첨,천봉 태흘,hasDisciple
+은월 우첨,용암 대의,hasDisciple
+은월 우첨,현진 치정,hasDisciple
+은월 우첨,추영 채진,hasDisciple
+백염 성우,화곡 육현,hasDisciple
+백염 성우,벽화 쌍인,hasDisciple
+백염 성우,송파 채흡,hasDisciple
+풍계 해숙,영월 서임,hasDisciple
+풍계 해숙,벽담 환조,hasDisciple
+풍계 해숙,지월 쾌옥,hasDisciple
+풍계 해숙,월송 취첨,hasDisciple
+풍계 해숙,경월 숭민,hasDisciple
+풍계 해숙,설월 한정,hasDisciple
+풍계 해숙,청하 월추,hasDisciple
+영월 서임,운암 한일,hasDisciple
+영월 서임,만허 묘정,hasDisciple
+운암 한일,평원 허즙,hasDisciple
+벽담 환조,영파 도붕,hasDisciple
+제허 보익,월하 의준,hasDisciple
+제허 보익,청하 광침,hasDisciple
+보성 원윤,금하 쾌찰,hasDisciple
+보성 원윤,제월 취정,hasDisciple
+화남 교찰,청담 학순,hasDisciple
+화남 교찰,고암 의준,hasDisciple
+태허 원조,사화 천우,hasDisciple
+태허 원조,해미 종활,hasDisciple
+벽파 법징,백곡 계진,hasDisciple
+벽파 법징,백암 계심,hasDisciple
+벽파 법징,백화 천계,hasDisciple
+벽파 법징,무휴 유성,hasDisciple
+벽파 법징,이곡 천기,hasDisciple
+벽파 법징,원영 천임,hasDisciple
+벽파 법징,도한_2,hasDisciple
+벽파 법징,천원_1,hasDisciple
+벽파 법징,천택,hasDisciple
+백곡 계진,연파 광륵,hasDisciple
+백곡 계진,천곡 융변,hasDisciple
+백곡 계진,성곡 상민,hasDisciple
+백곡 계진,완해 상균,hasDisciple
+연파 광륵,관해 찰형,hasDisciple
+연파 광륵,수곡 세징,hasDisciple
+완해 상균,백련 성일,hasDisciple
+완해 상균,환화 혜안,hasDisciple
+완해 상균,우화 축능,hasDisciple
+완해 상균,설화 영언,hasDisciple
+완해 상균,선곡 법진,hasDisciple
+설화 영언,춘봉 학간,hasDisciple
+설화 영언,명린 궤헌,hasDisciple
+설화 영언,청파 대휘,hasDisciple
+설화 영언,청암 행원,hasDisciple
+설화 영언,선월 조한,hasDisciple
+천곡 융변,설봉 궤한,hasDisciple
+천곡 융변,송월 현숙,hasDisciple
+백암 계심,취봉 지원,hasDisciple
+백암 계심,평암 삼찰,hasDisciple
+백암 계심,금곡 호기,hasDisciple
+백암 계심,설봉 각초,hasDisciple
+평암 삼찰,오암 선일,hasDisciple
+평암 삼찰,성곡 양숙,hasDisciple
+평암 삼찰,평송 처원,hasDisciple
+평암 삼찰,능허 혜붕,hasDisciple
+오암 선일,성암 혜명,hasDisciple
+오암 선일,현곡 육천,hasDisciple
+오암 선일,중봉 명책,hasDisciple
+무휴 유성,월조 영제,hasDisciple
+월조 영제,삼곡 총임,hasDisciple
+월조 영제,석곡 도유,hasDisciple
+월조 영제,성곡 묘정,hasDisciple
+월조 영제,해성 각심,hasDisciple
+삼곡 총임,청련 상눌,hasDisciple
+삼곡 총임,호명 체명,hasDisciple
+삼곡 총임,수월 서헌,hasDisciple
+삼곡 총임,벽봉 체흡,hasDisciple
+삼곡 총임,송운 장활,hasDisciple
+삼곡 총임,청송 학선,hasDisciple
+벽봉 체흡,송원 걸화,hasDisciple
+벽봉 체흡,월성 보윤,hasDisciple
+벽봉 체흡,해월 활우,hasDisciple
+이곡 천기,연파 도정,hasDisciple
+이곡 천기,동암 태유_2,hasDisciple
+동암 태유_2,침허 원조,hasDisciple
+침허 원조,담운 쾌능,hasDisciple
+백화 천계,금파 여심,hasDisciple
+백화 천계,계영 취하,hasDisciple
+백화 천계,용암 행성,hasDisciple
+백화 천계,명암 철회,hasDisciple
+백화 천계,송암 치총,hasDisciple
+백화 천계,성신,hasDisciple
+명암 철회,청송 법신,hasDisciple
+명암 철회,벽송 명제,hasDisciple
+환연 장륙,명월 행오,hasDisciple
+명월 행오,벽하 총찬,hasDisciple
+벽하 총찬,이염 월화,hasDisciple
+벽하 총찬,설봉 행집,hasDisciple
+벽하 총찬,풍암 충국,hasDisciple
+이염 월화,청파 행민,hasDisciple
+청파 행민,능곡 설찬,hasDisciple
+설봉 행집,금파 일휘,hasDisciple
+설봉 행집,추월 우책,hasDisciple
+청엄 석민,운봉 영우,hasDisciple
+청엄 석민,설봉 승우,hasDisciple
+청엄 석민,도봉 천희,hasDisciple
+청엄 석민,백운 계능,hasDisciple
+청엄 석민,서윤,hasDisciple
+청엄 석민,계침,hasDisciple
+청엄 석민,벽란,hasDisciple
+청엄 석민,볍령,hasDisciple
+청엄 석민,철규,hasDisciple
+청엄 석민,경호_1,hasDisciple
+청엄 석민,해미,hasDisciple
+운봉 영우,운파 의준,hasDisciple
+운봉 영우,풍암 묘경,hasDisciple
+운봉 영우,월화 문현,hasDisciple
+운봉 영우,월화 지원,hasDisciple
+운봉 영우,백파 극순,hasDisciple
+운봉 영우,월영 허영,hasDisciple
+운봉 영우,원봉 각심,hasDisciple
+운봉 영우,송월 인심,hasDisciple
+운봉 영우,혜월 지영,hasDisciple
+운봉 영우,함월 청변,hasDisciple
+운봉 영우,금파 월영,hasDisciple
+운봉 영우,운한 비형,hasDisciple
+운봉 영우,서심,hasDisciple
+운봉 영우,대웅,hasDisciple
+운봉 영우,각영_2,hasDisciple
+운봉 영우,무준,hasDisciple
+운봉 영우,각문,hasDisciple
+운봉 영우,명해,hasDisciple
+운봉 영우,운월,hasDisciple
+운봉 영우,충계,hasDisciple
+운봉 영우,각순_2,hasDisciple
+운봉 영우,영달,hasDisciple
+운봉 영우,문일,hasDisciple
+운봉 영우,법륜,hasDisciple
+운파 의준,미림 신익,hasDisciple
+운파 의준,지옹 인준,hasDisciple
+운파 의준,봉암 처우,hasDisciple
+운파 의준,인허 해안,hasDisciple
+운파 의준,서봉 청민,hasDisciple
+운파 의준,설곡 영변,hasDisciple
+운파 의준,현허 임총,hasDisciple
+운파 의준,송담 각량,hasDisciple
+운파 의준,월봉 정우,hasDisciple
+운파 의준,학곡 극총,hasDisciple
+운파 의준,환암 선흠,hasDisciple
+운파 의준,환영 성운,hasDisciple
+운파 의준,법하 신화,hasDisciple
+운파 의준,무외 광제,hasDisciple
+운파 의준,율봉 지응,hasDisciple
+운파 의준,영악 상인,hasDisciple
+운파 의준,청지 비해,hasDisciple
+운파 의준,한영 사제,hasDisciple
+운파 의준,벽파 원조,hasDisciple
+운파 의준,능파 교신,hasDisciple
+운파 의준,찰후,hasDisciple
+운파 의준,성조,hasDisciple
+운파 의준,비언,hasDisciple
+운파 의준,붕제,hasDisciple
+봉암 처우,청월 여징,hasDisciple
+청월 여징,벽송 총흠,hasDisciple
+서봉 청민,삼경 철관,hasDisciple
+서봉 청민,송암 덕휴,hasDisciple
+서봉 청민,용곡 진감,hasDisciple
+서봉 청민,용파 영옥,hasDisciple
+서봉 청민,운월 계호,hasDisciple
+서봉 청민,영월 계순,hasDisciple
+서봉 청민,경해 은혜,hasDisciple
+삼경 철관,성악 세인,hasDisciple
+삼경 철관,탄허 체옥,hasDisciple
+삼경 철관,흥파 지순,hasDisciple
+현허 임총,월파 설징,hasDisciple
+현허 임총,쌍계 시유,hasDisciple
+현허 임총,쌍봉 적찰,hasDisciple
+현허 임총,혜암 원균,hasDisciple
+송담 각량,설봉 승관,hasDisciple
+송담 각량,금파 광륵,hasDisciple
+송담 각량,심봉 자형,hasDisciple
+월봉 정우,월송 관성,hasDisciple
+월봉 정우,소림 수학,hasDisciple
+월봉 정우,태향 도전,hasDisciple
+학곡 극총,명곡 초연,hasDisciple
+학곡 극총,송암 선형,hasDisciple
+학곡 극총,노곡 위행,hasDisciple
+학곡 극총,적파 경찰,hasDisciple
+학곡 극총,학송 천건,hasDisciple
+학곡 극총,석저 구붕,hasDisciple
+학곡 극총,용봉 양언,hasDisciple
+학곡 극총,한월 천해,hasDisciple
+학곡 극총,월하 법규,hasDisciple
+송암 선형,관송 신열,hasDisciple
+적파 경찰,설월 관성,hasDisciple
+석저 구붕,환허 회신,hasDisciple
+용봉 양언,제월 광흔,hasDisciple
+환암 선흠,월파 태눌,hasDisciple
+환암 선흠,운곡 성심,hasDisciple
+환암 선흠,용암 학능,hasDisciple
+환암 선흠,환월 성안,hasDisciple
+환암 선흠,월주 진택,hasDisciple
+환암 선흠,누암 기억,hasDisciple
+환암 선흠,임봉 허임,hasDisciple
+환암 선흠,한송 성념,hasDisciple
+환암 선흠,청정 안일,hasDisciple
+월파 태눌,환영 광화,hasDisciple
+월파 태눌,침계 쾌정,hasDisciple
+월파 태눌,월곡 덕행,hasDisciple
+월파 태눌,풍계 도선,hasDisciple
+월파 태눌,침월 도환,hasDisciple
+월파 태눌,환허 관각,hasDisciple
+누암 기억,포용 태유,hasDisciple
+누암 기억,청파 궤천,hasDisciple
+무외 광제,설송 옥계,hasDisciple
+무외 광제,양허 법형,hasDisciple
+무외 광제,성하 묘정,hasDisciple
+무외 광제,월송 서붕,hasDisciple
+무외 광제,월국 명철,hasDisciple
+설송 옥계,월성 채웅,hasDisciple
+설송 옥계,침파 덕련,hasDisciple
+설송 옥계,천양 찬영,hasDisciple
+월국 명철,고암 찬흘,hasDisciple
+월국 명철,쌍운 육관,hasDisciple
+풍암 묘경,송담 지선,hasDisciple
+풍암 묘경,풍곡 천은,hasDisciple
+풍암 묘경,금파 성안,hasDisciple
+풍암 묘경,청풍 일영,hasDisciple
+풍암 묘경,청담 정징,hasDisciple
+풍암 묘경,청심 구익,hasDisciple
+송담 지선,백봉 상균,hasDisciple
+송담 지선,성봉 태현,hasDisciple
+송담 지선,연암 일행,hasDisciple
+송담 지선,무량 일념,hasDisciple
+송담 지선,낭월 체심,hasDisciple
+송담 지선,정월 보안,hasDisciple
+백봉 상균,청암 설은,hasDisciple
+백봉 상균,운월 서기,hasDisciple
+백봉 상균,휴암 선철,hasDisciple
+백봉 상균,쌍봉 의학,hasDisciple
+백봉 상균,경봉 해붕,hasDisciple
+백봉 상균,만월 국구,hasDisciple
+청담 정징,구암 긍신,hasDisciple
+구암 긍신,벽파 무흠,hasDisciple
+구암 긍신,규암 남헌,hasDisciple
+구암 긍신,설곡 양붕,hasDisciple
+구암 긍신,송립 원정,hasDisciple
+구암 긍신,월빈 지영,hasDisciple
+벽파 무흠,적묵 혜우,hasDisciple
+월화 문현,쌍곡 신담,hasDisciple
+월화 문현,향곡 구민,hasDisciple
+월화 문현,영월 축령,hasDisciple
+월화 문현,현월 각천,hasDisciple
+월화 문현,양봉 늑서,hasDisciple
+월화 문현,청암 선변,hasDisciple
+월화 문현,송파 임총,hasDisciple
+월화 문현,구암 박붕,hasDisciple
+월화 문현,송암 대기,hasDisciple
+월화 지원,월암 숭장,hasDisciple
+월화 지원,나곡 영성,hasDisciple
+월화 지원,송계 영옥,hasDisciple
+월화 지원,관영 사철_1,hasDisciple
+월화 지원,우철 숙명,hasDisciple
+원봉 각심,낭허 쾌원,hasDisciple
+함월 청변,낙파 극련,hasDisciple
+함월 청변,월파 만영,hasDisciple
+함월 청변,기암 취관,hasDisciple
+함월 청변,정진 일현,hasDisciple
+낙파 극련,완성 현탄,hasDisciple
+완성 현탄,월곡 자징,hasDisciple
+완성 현탄,용곡 혜흠,hasDisciple
+회경 홍변,연곡 영서,hasDisciple
+회경 홍변,청하 대운,hasDisciple
+회경 홍변,완성 상계,hasDisciple
+회경 홍변,목양 영안,hasDisciple
+회경 홍변,양곡 구기,hasDisciple
+회경 홍변,정곡 적치,hasDisciple
+회경 홍변,청흠,hasDisciple
+회경 홍변,연축,hasDisciple
+회경 홍변,보제,hasDisciple
+회경 홍변,체존,hasDisciple
+회경 홍변,대의,hasDisciple
+연곡 영서,능파 원신,hasDisciple
+연곡 영서,운영 수간,hasDisciple
+연곡 영서,교신,hasDisciple
+연곡 영서,수천,hasDisciple
+능파 원신,월파 익총,hasDisciple
+능파 원신,영허 해방,hasDisciple
+능파 원신,쌍운 이전,hasDisciple
+능파 원신,송파 의회,hasDisciple
+능파 원신,연화 해담,hasDisciple
+능파 원신,용암 응현,hasDisciple
+능파 원신,월봉 현륵,hasDisciple
+월파 익총,율봉 태진,hasDisciple
+영허 해방,정곡 묘혜,hasDisciple
+영허 해방,용담 도엄,hasDisciple
+영허 해방,연파 성안,hasDisciple
+영허 해방,용계 선우,hasDisciple
+영허 해방,서악 선인,hasDisciple
+영허 해방,영곡 현오,hasDisciple
+영허 해방,풍곡 도수,hasDisciple
+영허 해방,흥곡 장붕,hasDisciple
+영허 해방,월봉 지찬,hasDisciple
+영허 해방,영담 성탄_2,hasDisciple
+함영 계진,무진 계정,hasDisciple
+함영 계진,극종,hasDisciple
+함영 계진,종인,hasDisciple
+환적 의천,조영 신경,hasDisciple
+환적 의천,상희_1,hasDisciple
+환적 의천,청심,hasDisciple
+환적 의천,쾌민,hasDisciple
+적조 혜상,정영 행습,hasDisciple
+적조 혜상,취현,hasDisciple
+자영 천신,연화 두성,hasDisciple
+소요 태능,침굉 현변,hasDisciple
+소요 태능,지백 계우,hasDisciple
+소요 태능,해운 경열,hasDisciple
+소요 태능,계월 학눌,hasDisciple
+소요 태능,보광 처우,hasDisciple
+소요 태능,송파 천해,hasDisciple
+소요 태능,계영 극린,hasDisciple
+소요 태능,쌍운 광해,hasDisciple
+소요 태능,포허 담수,hasDisciple
+소요 태능,수월 사순,hasDisciple
+소요 태능,진해 뇌운,hasDisciple
+소요 태능,수월 극현,hasDisciple
+소요 태능,제월 수일,hasDisciple
+소요 태능,송월 정현,hasDisciple
+소요 태능,백련 탁옥,hasDisciple
+소요 태능,송월 천인,hasDisciple
+소요 태능,한매 각원,hasDisciple
+소요 태능,선월 영현,hasDisciple
+소요 태능,형계 순익,hasDisciple
+소요 태능,영월 선하,hasDisciple
+소요 태능,설월 경현,hasDisciple
+소요 태능,수운 문익,hasDisciple
+소요 태능,영향 응준,hasDisciple
+소요 태능,원조 성준,hasDisciple
+소요 태능,벽파 유흡,hasDisciple
+소요 태능,삼인,hasDisciple
+소요 태능,사언,hasDisciple
+소요 태능,유간,hasDisciple
+침굉 현변,계음 호연,hasDisciple
+침굉 현변,세진 문신,hasDisciple
+침굉 현변,고압 옥균,hasDisciple
+침굉 현변,월곡 태의,hasDisciple
+침굉 현변,침계 종륵,hasDisciple
+침굉 현변,호암 약휴,hasDisciple
+침굉 현변,의현_1,hasDisciple
+침굉 현변,응안,hasDisciple
+계음 호연,청하 진경,hasDisciple
+계음 호연,동악 재인,hasDisciple
+계음 호연,서악 등한,hasDisciple
+계음 호연,연해,hasDisciple
+계음 호연,민철,hasDisciple
+계음 호연,임휴,hasDisciple
+서악 등한,우암 혜거,hasDisciple
+서악 등한,성암 인혜,hasDisciple
+서악 등한,취암 회일,hasDisciple
+서악 등한,화담 보연,hasDisciple
+서악 등한,호암 벽해,hasDisciple
+서악 등한,유암 민정,hasDisciple
+서악 등한,청파 최웅,hasDisciple
+서악 등한,목파 정정,hasDisciple
+서악 등한,낙허 우행,hasDisciple
+서악 등한,금악 맹기,hasDisciple
+서악 등한,봉암 승엄,hasDisciple
+침계 종륵,무주 응안,hasDisciple
+무주 응안,운월 학헌,hasDisciple
+의현_1,표월 응화,hasDisciple
+의현_1,능허 민헌,hasDisciple
+표월 응화,원감,hasDisciple
+지백 계우,벽허 태은_1,hasDisciple
+지백 계우,회은 도흠,hasDisciple
+지백 계우,용곡 상천,hasDisciple
+지백 계우,상학,hasDisciple
+지백 계우,의명,hasDisciple
+지백 계우,명잠,hasDisciple
+해운 경열,취여 삼우,hasDisciple
+해운 경열,취암 운학,hasDisciple
+해운 경열,모운 삼성,hasDisciple
+해운 경열,단하 민영,hasDisciple
+해운 경열,허원 삼운,hasDisciple
+해운 경열,능허 옥잠,hasDisciple
+해운 경열,춘곡 문정,hasDisciple
+해운 경열,월파 영묵,hasDisciple
+해운 경열,한매 태시,hasDisciple
+해운 경열,명안,hasDisciple
+해운 경열,묘안,hasDisciple
+해운 경열,응성,hasDisciple
+해운 경열,선정,hasDisciple
+해운 경열,성언_2,hasDisciple
+해운 경열,혜침,hasDisciple
+해운 경열,선혜,hasDisciple
+해운 경열,천휘,hasDisciple
+해운 경열,일원,hasDisciple
+취여 삼우,화악 문신,hasDisciple
+취여 삼우,무구 계순,hasDisciple
+취여 삼우,서휘,hasDisciple
+화악 문신,화곡 여조,hasDisciple
+화악 문신,벽허 일환,hasDisciple
+화악 문신,현하 연징,hasDisciple
+화악 문신,원응 일한,hasDisciple
+화악 문신,월호 연명,hasDisciple
+화악 문신,청월 연철,hasDisciple
+화악 문신,무영 연견,hasDisciple
+화악 문신,청하 민상,hasDisciple
+화악 문신,몽성 허기,hasDisciple
+화악 문신,설봉 회정,hasDisciple
+화악 문신,지백 응택,hasDisciple
+화악 문신,혜월 취행,hasDisciple
+화악 문신,벽하 대우,hasDisciple
+화악 문신,백련 응택,hasDisciple
+화악 문신,목양 명색_1,hasDisciple
+화악 문신,현월 학잠,hasDisciple
+화악 문신,상월 영안,hasDisciple
+화악 문신,수정,hasDisciple
+화곡 여조,춘봉 준극,hasDisciple
+춘봉 준극,풍화 초헌,hasDisciple
+춘봉 준극,금운 조근,hasDisciple
+춘봉 준극,평월 의선,hasDisciple
+춘봉 준극,금계 사언,hasDisciple
+벽허 일환,낭성 성철,hasDisciple
+벽허 일환,월화 취일,hasDisciple
+벽허 일환,월영 상학,hasDisciple
+벽허 일환,월파 체학,hasDisciple
+벽허 일환,은우 지하,hasDisciple
+낭성 성철,경행 삼혜,hasDisciple
+낭성 성철,허조 민열,hasDisciple
+낭성 성철,수여_1,hasDisciple
+월파 체학,운은 총변,hasDisciple
+월파 체학,연성 인한,hasDisciple
+은우 지하,청변_1,hasDisciple
+현하 연징,서오 준경,hasDisciple
+현하 연징,관영 사철_2,hasDisciple
+현하 연징,낙서 정하,hasDisciple
+현하 연징,화월 각흔,hasDisciple
+현하 연징,화월 취흔,hasDisciple
+현하 연징,석호 천혜,hasDisciple
+현하 연징,우곡 적명,hasDisciple
+현하 연징,무주 정안,hasDisciple
+서오 준경,월성 성화,hasDisciple
+서오 준경,용화 성수,hasDisciple
+서오 준경,재곡 굉정,hasDisciple
+서오 준경,복파 긍잠,hasDisciple
+관영 사철_2,묵암 최인,hasDisciple
+관영 사철_2,금곡 쾌훈,hasDisciple
+낙서 정하,운계 한명,hasDisciple
+화월 각흔,금파 응종,hasDisciple
+화월 각흔,금죽 찰해,hasDisciple
+화월 각흔,변곡 문경,hasDisciple
+금죽 찰해,청담 호일,hasDisciple
+금죽 찰해,보암 보윤,hasDisciple
+설봉 회정,호곡 체성,hasDisciple
+설봉 회정,송파 각훤,hasDisciple
+설봉 회정,이봉 희영,hasDisciple
+설봉 회정,금하 무한,hasDisciple
+설봉 회정,태악 융성,hasDisciple
+설봉 회정,계월 조헌,hasDisciple
+설봉 회정,석암 시학,hasDisciple
+설봉 회정,대계 사학,hasDisciple
+설봉 회정,온곡 영택,hasDisciple
+설봉 회정,미암 영선,hasDisciple
+설봉 회정,진봉 심우,hasDisciple
+설봉 회정,정련 광학,hasDisciple
+설봉 회정,맹하 한정,hasDisciple
+설봉 회정,원경 시안,hasDisciple
+설봉 회정,서암 낭혜,hasDisciple
+설봉 회정,보계 등초,hasDisciple
+벽하 대우,징파 돈정,hasDisciple
+벽하 대우,용계 조기,hasDisciple
+벽하 대우,현암 채미,hasDisciple
+계월 학눌,우운 진희,hasDisciple
+계월 학눌,영감 혜침,hasDisciple
+계월 학눌,백련 계운,hasDisciple
+계월 학눌,청소 희옥,hasDisciple
+우운 진희,보운 도암,hasDisciple
+우운 진희,한계 신묵,hasDisciple
+우운 진희,용암 간초,hasDisciple
+우운 진희,우혹 의림,hasDisciple
+우운 진희,상훈,hasDisciple
+우운 진희,위현,hasDisciple
+한계 신묵,침허 청운,hasDisciple
+한계 신묵,호곡 청신,hasDisciple
+한계 신묵,청열,hasDisciple
+한계 신묵,효안,hasDisciple
+호곡 청신,귀적 진원,hasDisciple
+호곡 청신,운암 대백,hasDisciple
+호곡 청신,계암 탁영,hasDisciple
+호곡 청신,현암 치원,hasDisciple
+호곡 청신,풍암 낭일,hasDisciple
+호곡 청신,성곡 원해,hasDisciple
+호곡 청신,월암 처기,hasDisciple
+호곡 청신,취암 위식,hasDisciple
+호곡 청신,응암 우율,hasDisciple
+계암 탁영,낙봉 한기,hasDisciple
+계암 탁영,월허 계청,hasDisciple
+낙봉 한기,약우,hasDisciple
+월허 계청,정암 일원,hasDisciple
+월허 계청,남명 낙안,hasDisciple
+월허 계청,학성 재정,hasDisciple
+월허 계청,환공 조인,hasDisciple
+월허 계청,육몽,hasDisciple
+현암 치원,취월 각영,hasDisciple
+현암 치원,창암 임초,hasDisciple
+현암 치원,용파 각청,hasDisciple
+현암 치원,영월 정오,hasDisciple
+취월 각영,봉암 대현,hasDisciple
+취월 각영,추파 대명,hasDisciple
+취월 각영,낙하,hasDisciple
+취월 각영,호연,hasDisciple
+창암 임초,벽월 만연,hasDisciple
+창암 임초,재문,hasDisciple
+창암 임초,지감,hasDisciple
+창암 임초,혜안,hasDisciple
+월암 처기,덕파 천준,hasDisciple
+월암 처기,철암 행언_2,hasDisciple
+월암 처기,춘계 곽연,hasDisciple
+용암 간초,벽담 여환,hasDisciple
+용암 간초,향암 대삼,hasDisciple
+용암 간초,동곡 창신,hasDisciple
+용암 간초,영허 금해,hasDisciple
+용암 간초,침운 경일,hasDisciple
+용암 간초,영서 덕민,hasDisciple
+용암 간초,청월 추연,hasDisciple
+용암 간초,벽허 돈수,hasDisciple
+용암 간초,동봉 초영,hasDisciple
+벽담 여환,춘봉 취미,hasDisciple
+춘봉 취미,원영 성민,hasDisciple
+영감 혜침,금파 원준_2,hasDisciple
+영감 혜침,낙운 지일,hasDisciple
+영감 혜침,개관 법안,hasDisciple
+영감 혜침,취암 법행,hasDisciple
+영감 혜침,홍파 학심,hasDisciple
+영감 혜침,찬영,hasDisciple
+금파 원준_2,혜문,hasDisciple
+낙운 지일,임한 청인,hasDisciple
+낙운 지일,회진 의심,hasDisciple
+낙운 지일,경운 재숙,hasDisciple
+낙운 지일,초박 최보,hasDisciple
+임한 청인,남파 수안,hasDisciple
+남파 수안,낙월 성징,hasDisciple
+남파 수안,송담 영수,hasDisciple
+남파 수안,송악 명성,hasDisciple
+송담 영수,용운 수구,hasDisciple
+경운 재숙,불암 계천,hasDisciple
+경운 재숙,제월 화백,hasDisciple
+경운 재숙,대곡 혜총,hasDisciple
+경운 재숙,운제 정택,hasDisciple
+경운 재숙,용연 선학,hasDisciple
+경운 재숙,무영 선수,hasDisciple
+경운 재숙,백련 지연,hasDisciple
+불암 계천,봉암 밀화,hasDisciple
+불암 계천,동명 설초,hasDisciple
+불암 계천,기암 회영,hasDisciple
+불암 계천,도정,hasDisciple
+도정,대유,hasDisciple
+용연 선학,백봉 초행,hasDisciple
+용연 선학,이우 봉관,hasDisciple
+백봉 초행,학암 성혜,hasDisciple
+백봉 초행,청단,hasDisciple
+이우 봉관,구선 대증,hasDisciple
+무영 선수,월곡 호연,hasDisciple
+개관 법안,수한,hasDisciple
+개관 법안,지안,hasDisciple
+개관 법안,쌍익,hasDisciple
+취암 법행,석환,hasDisciple
+홍파 학심,반운 자감,hasDisciple
+반운 자감,백옥,hasDisciple
+반운 자감,새암,hasDisciple
+보광 처우,송균 극민,hasDisciple
+송균 극민,한곡 성현,hasDisciple
+송균 극민,송매 법희,hasDisciple
+송균 극민,회적 각헌,hasDisciple
+송매 법희,서운 취간,hasDisciple
+송파 천해,함화 보준,hasDisciple
+함화 보준,연화 혜철,hasDisciple
+계영 극린,함우 의영,hasDisciple
+함우 의영,목암 선정,hasDisciple
+목암 선정,취하 청권,hasDisciple
+목암 선정,취암 각형,hasDisciple
+목암 선정,밀화 원행,hasDisciple
+목암 선정,용각 준각,hasDisciple
+목암 선정,취봉 명붕,hasDisciple
+목암 선정,취우 뇌붕,hasDisciple
+목암 선정,취성 사일,hasDisciple
+목암 선정,치명,hasDisciple
+목암 선정,보운,hasDisciple
+쌍운 광해,한계 혜규,hasDisciple
+쌍운 광해,두구 원준,hasDisciple
+쌍운 광해,금하 지연,hasDisciple
+쌍운 광해,무의 학숭,hasDisciple
+쌍운 광해,월제 명운,hasDisciple
+쌍운 광해,청파 혜희,hasDisciple
+쌍운 광해,공월 성징,hasDisciple
+쌍운 광해,호영 해기,hasDisciple
+쌍운 광해,월파 혜인,hasDisciple
+쌍운 광해,성혜,hasDisciple
+쌍운 광해,수서,hasDisciple
+한계 혜규,해운,hasDisciple
+한계 혜규,인문,hasDisciple
+월파 혜인,상헌,hasDisciple
+포허 담수,명경 계주,hasDisciple
+포허 담수,현월 의영,hasDisciple
+포허 담수,천곡 처학,hasDisciple
+현월 의영,찬견,hasDisciple
+현월 의영,성열,hasDisciple
+현월 의영,법린,hasDisciple
+수월 사순,취운 종일,hasDisciple
+취운 종일,월영 축잠,hasDisciple
+취운 종일,완허 청안,hasDisciple
+취운 종일,혜월 성민,hasDisciple
+취운 종일,능허 청운,hasDisciple
+취운 종일,해월 진응,hasDisciple
+취운 종일,피운 자명,hasDisciple
+월영 축잠,의종,hasDisciple
+완허 청안,무영 묘훈,hasDisciple
+완허 청안,계월 도행,hasDisciple
+완허 청안,무위 각민,hasDisciple
+완허 청안,추월 계호,hasDisciple
+완허 청안,적조 응일,hasDisciple
+완허 청안,수암 현찬,hasDisciple
+완허 청안,추월 인호,hasDisciple
+완허 청안,백운 영학,hasDisciple
+완허 청안,해월 대성,hasDisciple
+계월 도행,의암 현철,hasDisciple
+의암 현철,도찰,hasDisciple
+무위 각민,고경 성현,hasDisciple
+적조 응일,민희,hasDisciple
+추월 인호,청암 학종,hasDisciple
+청암 학종,담연 적관,hasDisciple
+청암 학종,서운 보인,hasDisciple
+청암 학종,정파 성해,hasDisciple
+청암 학종,인월 정규,hasDisciple
+청암 학종,금파 학훈,hasDisciple
+청암 학종,처운_1,hasDisciple
+청암 학종,두찰,hasDisciple
+청암 학종,회인,hasDisciple
+청암 학종,체주,hasDisciple
+혜월 성민,환월 명열,hasDisciple
+혜월 성민,설봉 명신,hasDisciple
+혜월 성민,현담 호연,hasDisciple
+혜월 성민,광찰,hasDisciple
+혜월 성민,원일,hasDisciple
+환월 명열,홍파 추담,hasDisciple
+환월 명열,제월 경언,hasDisciple
+현담 호연,춘파 의준,hasDisciple
+현담 호연,해은,hasDisciple
+춘파 의준,소운 찬명,hasDisciple
+춘파 의준,벽하 체화,hasDisciple
+춘파 의준,치우,hasDisciple
+춘파 의준,도붕,hasDisciple
+진해 뇌운,천고 뇌건,hasDisciple
+진해 뇌운,제월 명원,hasDisciple
+진해 뇌운,관수 인휘,hasDisciple
+진해 뇌운,호계 혜휴,hasDisciple
+진해 뇌운,형암 초화,hasDisciple
+진해 뇌운,향림 처상,hasDisciple
+진해 뇌운,운봉 옥잠,hasDisciple
+진해 뇌운,낙전 신화,hasDisciple
+진해 뇌운,원택 성혜,hasDisciple
+진해 뇌운,원증 영각,hasDisciple
+진해 뇌운,광제 옥령,hasDisciple
+진해 뇌운,백련 경열,hasDisciple
+진해 뇌운,월영 인잠,hasDisciple
+진해 뇌운,낙한 의훈,hasDisciple
+진해 뇌운,청호 인한,hasDisciple
+진해 뇌운,처여,hasDisciple
+진해 뇌운,계연,hasDisciple
+진해 뇌운,인준,hasDisciple
+진해 뇌운,자신,hasDisciple
+제월 명원,추계 삼간,hasDisciple
+호계 혜휴,낙서 해감,hasDisciple
+호계 혜휴,보응 상환,hasDisciple
+호계 혜휴,형봉 태민,hasDisciple
+호계 혜휴,보관 청현,hasDisciple
+호계 혜휴,낭월 의청,hasDisciple
+호계 혜휴,낙파 변수,hasDisciple
+호계 혜휴,환응 인성,hasDisciple
+호계 혜휴,보문 인홍,hasDisciple
+호계 혜휴,관제 희우,hasDisciple
+호계 혜휴,선파 정안,hasDisciple
+호계 혜휴,구봉 응원,hasDisciple
+호계 혜휴,은암 설우,hasDisciple
+호계 혜휴,성민,hasDisciple
+형봉 태민,천오,hasDisciple
+수월 극현,목양 처상,hasDisciple
+수월 극현,탄학,hasDisciple
+수월 극현,찬징,hasDisciple
+목양 처상,편후 민종,hasDisciple
+제월 수일,월해 일옥,hasDisciple
+제월 수일,월암 은탄,hasDisciple
+제월 수일,반운 상훈,hasDisciple
+제월 수일,화월 현옥,hasDisciple
+제월 수일,영파 천구,hasDisciple
+제월 수일,금월 지탄,hasDisciple
+제월 수일,설곡 상간,hasDisciple
+제월 수일,원명 삼안,hasDisciple
+제월 수일,찬명,hasDisciple
+월해 일옥,능허 유형,hasDisciple
+월해 일옥,벽해 의심,hasDisciple
+월해 일옥,기암 만훈,hasDisciple
+월해 일옥,추파 담화,hasDisciple
+월해 일옥,계영 삼인,hasDisciple
+월해 일옥,영파 대명,hasDisciple
+월해 일옥,영악 의일,hasDisciple
+월해 일옥,취암 태순,hasDisciple
+벽해 의심,입영 진원,hasDisciple
+기암 만훈,은매 여현,hasDisciple
+기암 만훈,영호 천휴,hasDisciple
+기암 만훈,포허 성감,hasDisciple
+기암 만훈,광악 자정,hasDisciple
+기암 만훈,동악 계성,hasDisciple
+기암 만훈,창명 경호,hasDisciple
+기암 만훈,정월 선관,hasDisciple
+영파 대명,연담 민희,hasDisciple
+추파 담화,흥화 선감,hasDisciple
+영악 의일,무가 현옥,hasDisciple
+영악 의일,학봉 명탄,hasDisciple
+영악 의일,우암 설현,hasDisciple
+영악 의일,진허 지원,hasDisciple
+영악 의일,응암 성화,hasDisciple
+영악 의일,응봉 도화,hasDisciple
+무가 현옥,유감,hasDisciple
+학봉 명탄,풍곡 도성,hasDisciple
+화월 현옥,취운 일민,hasDisciple
+화월 현옥,모은 지훈,hasDisciple
+화월 현옥,조월 출격,hasDisciple
+화월 현옥,추담 재훈,hasDisciple
+취운 일민,퇴암 태관_2,hasDisciple
+모은 지훈,취봉 청준,hasDisciple
+모은 지훈,서곡 진영,hasDisciple
+모은 지훈,침성 승휘,hasDisciple
+모은 지훈,정려 선철,hasDisciple
+모은 지훈,정은 탄,hasDisciple
+모은 지훈,설악 처민,hasDisciple
+모은 지훈,설담 자우,hasDisciple
+모은 지훈,반한 재안,hasDisciple
+모은 지훈,오봉 일진,hasDisciple
+모은 지훈,성암 육순,hasDisciple
+모은 지훈,휴암 최한,hasDisciple
+모은 지훈,침봉 청연,hasDisciple
+모은 지훈,남양 재원,hasDisciple
+모은 지훈,영암 성준,hasDisciple
+모은 지훈,송악 관유,hasDisciple
+설악 처민,순암 설해,hasDisciple
+설담 자우,청은 영원,hasDisciple
+설담 자우,홍파 근성,hasDisciple
+설담 자우,은암 윤성,hasDisciple
+설담 자우,운암 혜식,hasDisciple
+설담 자우,나은 취원,hasDisciple
+설담 자우,나암 승제,hasDisciple
+설담 자우,완봉 대오,hasDisciple
+설담 자우,영파 익잠,hasDisciple
+설담 자우,금운 의구,hasDisciple
+나암 승제,성연,hasDisciple
+취봉 청준,심곡 혜관,hasDisciple
+취봉 청준,경암 초화,hasDisciple
+영암 성준,월성 재진,hasDisciple
+영파 천구,송악 도현,hasDisciple
+영파 천구,영월 현휘,hasDisciple
+영파 천구,청백 설영,hasDisciple
+영파 천구,고한 보기,hasDisciple
+원명 삼안,수형,hasDisciple
+송월 정현,법찬,hasDisciple
+송월 정현,정응,hasDisciple
+송월 정현,원변_1,hasDisciple
+백련 탁옥,능허 처영,hasDisciple
+능허 처영,풍계 상훈,hasDisciple
+풍계 상훈,사일,hasDisciple
+취암 운학,월파 순정,hasDisciple
+취암 운학,침풍 일원,hasDisciple
+취암 운학,해민,hasDisciple
+취암 운학,학상,hasDisciple
+단하 민영,육행,hasDisciple
+단하 민영,성준_2,hasDisciple
+단하 민영,태희,hasDisciple
+단하 민영,의정_2,hasDisciple
+단하 민영,구언,hasDisciple
+모운 삼성,백하 명학,hasDisciple
+모운 삼성,설곡 수우,hasDisciple
+모운 삼성,은우 수여,hasDisciple
+설곡 수우,송악 홍인,hasDisciple
+설곡 수우,영봉 자징,hasDisciple
+설곡 수우,벽송 세화,hasDisciple
+영봉 자징,백파 진수,hasDisciple
+백파 진수,환월 민숙,hasDisciple
+환월 민숙,봉암 쾌일,hasDisciple
+환월 민숙,정파 유의,hasDisciple
+환월 민숙,서량,hasDisciple
+능허 옥잠,호월 현익,hasDisciple
+호월 현익,성묵 신안,hasDisciple
+성묵 신안,진위 계환,hasDisciple
+성묵 신안,정파 계선,hasDisciple
+성묵 신안,월현 원혜,hasDisciple
+성묵 신안,환월 진구,hasDisciple
+성묵 신안,효오 체봉,hasDisciple
+성묵 신안,취월 취선,hasDisciple
+상월 영안,벽파 경암,hasDisciple
+태악 융성,서운 원혜,hasDisciple
+태악 융성,우린,hasDisciple
+정관 일선,임성 충언,hasDisciple
+정관 일선,호연 태호,hasDisciple
+정관 일선,무염 계훈_2,hasDisciple
+정관 일선,운곡 충휘,hasDisciple
+정관 일선,운흥 성희,hasDisciple
+정관 일선,사안 충인,hasDisciple
+임성 충언,송파 각민,hasDisciple
+임성 충언,남봉 영신,hasDisciple
+임성 충언,무경 영운,hasDisciple
+임성 충언,원응 지근,hasDisciple
+임성 충언,지선,hasDisciple
+임성 충언,지묵,hasDisciple
+임성 충언,성현,hasDisciple
+임성 충언,규습,hasDisciple
+임성 충언,천승,hasDisciple
+임성 충언,옥휴,hasDisciple
+임성 충언,의엄,hasDisciple
+임성 충언,덕인,hasDisciple
+임성 충언,해정,hasDisciple
+임성 충언,유승,hasDisciple
+임성 충언,행수,hasDisciple
+임성 충언,덕여,hasDisciple
+임성 충언,경해,hasDisciple
+임성 충언,태충,hasDisciple
+임성 충언,법인,hasDisciple
+임성 충언,의규,hasDisciple
+송파 각민,동운 혜원,hasDisciple
+송파 각민,소연 영주,hasDisciple
+송파 각민,반운 광헌,hasDisciple
+송파 각민,대송 묘원,hasDisciple
+송파 각민,승담,hasDisciple
+동운 혜원,무주 행규,hasDisciple
+동운 혜원,환허 풍열,hasDisciple
+동운 혜원,천향 계훈,hasDisciple
+동운 혜원,지월 선인,hasDisciple
+동운 혜원,월파 각연,hasDisciple
+동운 혜원,시화 천순,hasDisciple
+동운 혜원,동악 수오,hasDisciple
+동운 혜원,청월 홍우,hasDisciple
+동운 혜원,반월 홍해,hasDisciple
+동운 혜원,완허 천신,hasDisciple
+동운 혜원,신규,hasDisciple
+동운 혜원,담흘,hasDisciple
+무주 행규,사송 최백,hasDisciple
+무주 행규,월암 지명,hasDisciple
+무주 행규,의초,hasDisciple
+사송 최백,영허 체심,hasDisciple
+영허 체심,벽송 길상,hasDisciple
+영허 체심,해월 호성,hasDisciple
+영허 체심,두허 세민,hasDisciple
+환허 풍열,여청,hasDisciple
+환허 풍열,희안,hasDisciple
+월파 각연,월하 조안,hasDisciple
+월파 각연,월곡 원준,hasDisciple
+월파 각연,반운 채헌,hasDisciple
+월하 조안,침월 선인,hasDisciple
+월하 조안,송매 현하,hasDisciple
+월하 조안,용파 원감,hasDisciple
+용파 원감,월포 방신,hasDisciple
+시화 천순,월봉 천흠,hasDisciple
+시화 천순,영월 처밀,hasDisciple
+시화 천순,대화 홍오,hasDisciple
+청월 홍우,무영 설순,hasDisciple
+청월 홍우,진휘,hasDisciple
+대송 묘원,침운 담화,hasDisciple
+대송 묘원,설곡 상능,hasDisciple
+대송 묘원,완월 처휘,hasDisciple
+침운 담화,찬언,hasDisciple
+완월 처휘,춘계 두혜,hasDisciple
+원응 지근,능허 천승,hasDisciple
+원응 지근,청련 경뇌,hasDisciple
+원응 지근,뇌진 철웅,hasDisciple
+원응 지근,벽허 행수,hasDisciple
+원응 지근,도계 채퉁,hasDisciple
+원응 지근,봉악 태감,hasDisciple
+원응 지근,추계 유문,hasDisciple
+원응 지근,목양 명색_2,hasDisciple
+원응 지근,형악 치옥,hasDisciple
+원응 지근,안곡 종민,hasDisciple
+원응 지근,목은 법성,hasDisciple
+원응 지근,숭암 혜종,hasDisciple
+원응 지근,계월 혜찬,hasDisciple
+원응 지근,쌍암 탁영,hasDisciple
+원응 지근,성산 경열,hasDisciple
+원응 지근,애경 해심,hasDisciple
+원응 지근,오성,hasDisciple
+원응 지근,대휴,hasDisciple
+원응 지근,득심,hasDisciple
+추계 유문,무경 자수,hasDisciple
+추계 유문,함계 관천,hasDisciple
+추계 유문,남계 혜영,hasDisciple
+추계 유문,효성,hasDisciple
+추계 유문,수원,hasDisciple
+추계 유문,탄원,hasDisciple
+무경 자수,형계 설영,hasDisciple
+무경 자수,백호 승철,hasDisciple
+무경 자수,양성 장휘,hasDisciple
+무경 자수,고암 일상,hasDisciple
+무경 자수,목암 처우,hasDisciple
+무경 자수,백담 혜관,hasDisciple
+무경 자수,양심 영봉,hasDisciple
+무경 자수,고송 회경,hasDisciple
+무경 자수,고경 청휘,hasDisciple
+무경 자수,선월 축습,hasDisciple
+무경 자수,서계 치환,hasDisciple
+무경 자수,백파 처휘,hasDisciple
+무경 자수,벽해 종인,hasDisciple
+무경 자수,송곡 대총,hasDisciple
+무경 자수,설봉 성원,hasDisciple
+무경 자수,정암 관성,hasDisciple
+무경 자수,함월 제추,hasDisciple
+무경 자수,진곡 취일,hasDisciple
+무경 자수,한매 각민,hasDisciple
+무경 자수,대양 지일,hasDisciple
+무경 자수,완암 정진,hasDisciple
+무경 자수,허곡 성심,hasDisciple
+무경 자수,포월 인기,hasDisciple
+무경 자수,낙서 신총,hasDisciple
+형계 설영,서악 청민,hasDisciple
+형계 설영,와송 도엄,hasDisciple
+형계 설영,침송 태휴,hasDisciple
+목암 처우,황악 청양,hasDisciple
+목암 처우,대암 진현,hasDisciple
+목암 처우,서암 우진,hasDisciple
+목암 처우,인파 찬명,hasDisciple
+목암 처우,화봉 도화,hasDisciple
+목암 처우,벽오 현우,hasDisciple
+목암 처우,쇄운 관평,hasDisciple
+목암 처우,구암 현침,hasDisciple
+목암 처우,장악 쾌능,hasDisciple
+목암 처우,청송 일연,hasDisciple
+목암 처우,서월 조헌,hasDisciple
+목암 처우,천봉 태윤,hasDisciple
+황악 청양,효정,hasDisciple
+황악 청양,탄영,hasDisciple
+황악 청양,국구,hasDisciple
+황악 청양,정지,hasDisciple
+황악 청양,강의,hasDisciple
+양심 영봉,반룡 처원,hasDisciple
+양심 영봉,대연 성초,hasDisciple
+양심 영봉,낙암 회한,hasDisciple
+반룡 처원,운파 자한,hasDisciple
+반룡 처원,송파 수찬,hasDisciple
+반룡 처원,월파 성우,hasDisciple
+반룡 처원,송암 태관,hasDisciple
+반룡 처원,용파 성탄,hasDisciple
+고송 회경,환봉 묵혜,hasDisciple
+고경 청휘,덕암 혜민,hasDisciple
+고경 청휘,쌍용 유언,hasDisciple
+고경 청휘,용곡 진조,hasDisciple
+선월 축습,정공 허성,hasDisciple
+선월 축습,정성 성심,hasDisciple
+선월 축습,정련 석인,hasDisciple
+선월 축습,정허 쾌민,hasDisciple
+선월 축습,봉암 회혜,hasDisciple
+정허 쾌민,금봉 태기,hasDisciple
+정허 쾌민,포일,hasDisciple
+송곡 대총,환영 향원,hasDisciple
+진곡 취일,은파 탈몽,hasDisciple
+진곡 취일,백련 관하,hasDisciple
+진곡 취일,남명 대붕,hasDisciple
+대양 지일,유곡 태열,hasDisciple
+대양 지일,월영 심인,hasDisciple
+목양 명색_2,송매 숭오,hasDisciple
+애경 해심,원변_2,hasDisciple
+애경 해심,각명,hasDisciple
+애경 해심,혜오,hasDisciple
+남봉 영신,죽암 계성,hasDisciple
+남봉 영신,애운 의서,hasDisciple
+남봉 영신,지휘_2,hasDisciple
+무경 영운,은암 취탕,hasDisciple
+호연 태호,구암 혜관,hasDisciple
+호연 태호,순우 학계,hasDisciple
+호연 태호,벽하 성정,hasDisciple
+호연 태호,형곡 성일,hasDisciple
+호연 태호,영원,hasDisciple
+호연 태호,경담,hasDisciple
+호연 태호,천원_2,hasDisciple
+호연 태호,옥명_1,hasDisciple
+호연 태호,지언,hasDisciple
+호연 태호,성휘,hasDisciple
+구암 혜관,청하 인종,hasDisciple
+구암 혜관,청파 청원,hasDisciple
+구암 혜관,승암,hasDisciple
+구암 혜관,지한,hasDisciple
+구암 혜관,지영_2,hasDisciple
+구암 혜관,진기_2,hasDisciple
+구암 혜관,운습,hasDisciple
+벽하 성정,매곡 사인,hasDisciple
+벽하 성정,석암 지진,hasDisciple
+벽하 성정,월파 법웅,hasDisciple
+벽하 성정,백한 진한,hasDisciple
+벽하 성정,수인,hasDisciple
+벽하 성정,청감,hasDisciple
+벽하 성정,태윤,hasDisciple
+매곡 사인,송암 탁눌,hasDisciple
+석암 지진,풍곡 성오,hasDisciple
+형곡 성일,금계 민기,hasDisciple
+무염 계훈_2,현응 상원,hasDisciple
+무염 계훈_2,벽허 태은_2,hasDisciple
+현응 상원,백설 문신,hasDisciple
+현응 상원,반운 문변,hasDisciple
+현응 상원,원응 경임,hasDisciple
+운곡 충휘,금파 일여,hasDisciple
+운곡 충휘,보월 영서,hasDisciple
+운곡 충휘,백련 보철,hasDisciple
+운곡 충휘,환적 지문,hasDisciple
+운곡 충휘,벽응 석숭,hasDisciple
+운곡 충휘,설봉 희안_1,hasDisciple
+보월 영서,평전 신열,hasDisciple
+환적 지문,철조,hasDisciple
+벽응 석숭,인상,hasDisciple
+벽응 석숭,자은,hasDisciple
+은파 탈몽,용암 추성,hasDisciple
+은파 탈몽,벽파 쾌홍,hasDisciple
+은파 탈몽,벽담 성활,hasDisciple
+고송 회경,금곡 극명,hasDisciple
+고송 회경,율암 계학,hasDisciple
+고송 회경,탁암 계옥,hasDisciple
+고송 회경,대암 계홍,hasDisciple
+부휴 선수,벽암 각성,hasDisciple
+부휴 선수,송암 계익,hasDisciple
+부휴 선수,뇌정 응묵,hasDisciple
+부휴 선수,대가 희옥,hasDisciple
+부휴 선수,송계 성현,hasDisciple
+부휴 선수,고한 희언_1,hasDisciple
+부휴 선수,해련 선택,hasDisciple
+부휴 선수,보감 혜일,hasDisciple
+부휴 선수,환적 인문,hasDisciple
+부휴 선수,포허 담수,hasDisciple
+벽암 각성,취미 수초,hasDisciple
+벽암 각성,백곡 처능,hasDisciple
+벽암 각성,고운 정특,hasDisciple
+벽암 각성,모운 진언,hasDisciple
+벽암 각성,동림 혜원,hasDisciple
+벽암 각성,벽천 정현,hasDisciple
+벽암 각성,월파 인영,hasDisciple
+벽암 각성,무의 천연,hasDisciple
+벽암 각성,제하 청순,hasDisciple
+벽암 각성,유곡 청경,hasDisciple
+벽암 각성,한계 현일,hasDisciple
+벽암 각성,연화 인욱,hasDisciple
+벽암 각성,나암 진일,hasDisciple
+벽암 각성,침허 율계,hasDisciple
+벽암 각성,회은 응준,hasDisciple
+벽암 각성,허월 승준,hasDisciple
+벽암 각성,회적 성오,hasDisciple
+벽암 각성,제하 정특,hasDisciple
+벽암 각성,함화 혜인,hasDisciple
+벽암 각성,반운 상욱,hasDisciple
+벽암 각성,동계 경일,hasDisciple
+벽암 각성,뇌음 경연,hasDisciple
+벽암 각성,애운 천홍,hasDisciple
+벽암 각성,섭허 인규,hasDisciple
+벽암 각성,쌍산 인행,hasDisciple
+벽암 각성,설봉 희안_2,hasDisciple
+벽암 각성,영안 담희,hasDisciple
+벽암 각성,청담 혜휘,hasDisciple
+벽암 각성,송봉 삼우,hasDisciple
+벽암 각성,금파 신여,hasDisciple
+벽암 각성,고운 설우,hasDisciple
+벽암 각성,곤륜 준극,hasDisciple
+벽암 각성,원응 보천,hasDisciple
+벽암 각성,고한 희언_2,hasDisciple
+벽암 각성,환호 유문,hasDisciple
+벽암 각성,한영 신홍,hasDisciple
+벽암 각성,선화 경림,hasDisciple
+벽암 각성,성영,hasDisciple
+벽암 각성,선일,hasDisciple
+벽암 각성,유극,hasDisciple
+벽암 각성,민성,hasDisciple
+벽암 각성,의현_2,hasDisciple
+벽암 각성,나묵,hasDisciple
+벽암 각성,경눌,hasDisciple
+벽암 각성,상희_2,hasDisciple
+벽암 각성,삼우,hasDisciple
+벽암 각성,인철,hasDisciple
+벽암 각성,승언,hasDisciple
+벽암 각성,경율,hasDisciple
+벽암 각성,천민,hasDisciple
+취미 수초,백암 성총,hasDisciple
+취미 수초,취암 해란,hasDisciple
+취미 수초,설파 민기,hasDisciple
+취미 수초,성곡 철조,hasDisciple
+취미 수초,휴암 천민,hasDisciple
+취미 수초,채진 각현,hasDisciple
+취미 수초,청담 처신,hasDisciple
+취미 수초,현해 각선,hasDisciple
+취미 수초,구봉 광륵,hasDisciple
+취미 수초,설계 천기,hasDisciple
+취미 수초,태진 지삼,hasDisciple
+취미 수초,조계 초화,hasDisciple
+취미 수초,휘죽 인정,hasDisciple
+취미 수초,혜공 상회,hasDisciple
+취미 수초,설계 처림,hasDisciple
+취미 수초,취암 혜영,hasDisciple
+취미 수초,구련 묘운,hasDisciple
+취미 수초,옥뢰 양열,hasDisciple
+취미 수초,적조 경렴,hasDisciple
+취미 수초,종암 천눌,hasDisciple
+취미 수초,금파 옥균,hasDisciple
+취미 수초,평착,hasDisciple
+취미 수초,석흘,hasDisciple
+취미 수초,월인,hasDisciple
+취미 수초,방흠,hasDisciple
+취미 수초,학량,hasDisciple
+취미 수초,혜체,hasDisciple
+취미 수초,호련,hasDisciple
+취미 수초,성우,hasDisciple
+취미 수초,정안,hasDisciple
+취미 수초,정현,hasDisciple
+취미 수초,상영,hasDisciple
+취미 수초,나습,hasDisciple
+취미 수초,청변_2,hasDisciple
+취미 수초,관휴,hasDisciple
+취미 수초,오익,hasDisciple
+취미 수초,천해,hasDisciple
+취미 수초,우감,hasDisciple
+취미 수초,총현,hasDisciple
+백암 성총,무용 수연,hasDisciple
+백암 성총,석실 명안,hasDisciple
+백암 성총,서암 만훈,hasDisciple
+백암 성총,조봉 준각,hasDisciple
+백암 성총,우계 준익,hasDisciple
+백암 성총,벽오 추경,hasDisciple
+백암 성총,명곡 현안,hasDisciple
+백암 성총,청파 혜영,hasDisciple
+백암 성총,송암 위재,hasDisciple
+백암 성총,설안 성학,hasDisciple
+백암 성총,태고 성수,hasDisciple
+백암 성총,회암 운권,hasDisciple
+백암 성총,퇴한 성민,hasDisciple
+백암 성총,지족 충면,hasDisciple
+백암 성총,벽하 경영,hasDisciple
+백암 성총,삼기,hasDisciple
+백암 성총,각현,hasDisciple
+백암 성총,덕민,hasDisciple
+백암 성총,청변_3,hasDisciple
+백암 성총,원변,hasDisciple
+백암 성총,노이,hasDisciple
+백암 성총,응찬,hasDisciple
+무용 수연,영해 약탄,hasDisciple
+무용 수연,함영 상징,hasDisciple
+무용 수연,낙서 취심,hasDisciple
+무용 수연,만성 대기,hasDisciple
+무용 수연,운암 취호,hasDisciple
+무용 수연,만리 붕척,hasDisciple
+무용 수연,은봉 지명,hasDisciple
+무용 수연,덕봉 회탄,hasDisciple
+무용 수연,쌍민 취적,hasDisciple
+무용 수연,금파 달진,hasDisciple
+무용 수연,선운 영훈,hasDisciple
+무용 수연,금봉 학수,hasDisciple
+무용 수연,보응 위정,hasDisciple
+무용 수연,완화 처해,hasDisciple
+무용 수연,두륜 청성,hasDisciple
+무용 수연,우암 현서,hasDisciple
+무용 수연,정흠,hasDisciple
+무용 수연,돈오,hasDisciple
+무용 수연,삼백,hasDisciple
+영해 약탄,서유 축한,hasDisciple
+영해 약탄,벽정 붕민,hasDisciple
+영해 약탄,풍암 세찰,hasDisciple
+영해 약탄,연하 숭신,hasDisciple
+영해 약탄,홍파 적우,hasDisciple
+영해 약탄,율봉 담정,hasDisciple
+영해 약탄,죽암 창익,hasDisciple
+영해 약탄,환원 창규,hasDisciple
+영해 약탄,수월 징혜,hasDisciple
+영해 약탄,신원,hasDisciple
+풍암 세찰,운봉 징안,hasDisciple
+풍암 세찰,백화 팔정,hasDisciple
+풍암 세찰,송담 신상,hasDisciple
+풍암 세찰,정암 사인,hasDisciple
+풍암 세찰,화월 현간,hasDisciple
+풍암 세찰,해운 상린,hasDisciple
+풍암 세찰,오봉 은현,hasDisciple
+풍암 세찰,묵암 최상,hasDisciple
+풍암 세찰,응암 낭윤,hasDisciple
+풍암 세찰,송파 여심,hasDisciple
+풍암 세찰,제운 해징,hasDisciple
+풍암 세찰,청파 성우,hasDisciple
+풍암 세찰,유악 책현,hasDisciple
+풍암 세찰,선악 간혜,hasDisciple
+풍암 세찰,경암 돈화,hasDisciple
+풍암 세찰,벽담 행인,hasDisciple
+운봉 징안,성암 의수,hasDisciple
+운봉 징안,남파 척오,hasDisciple
+운봉 징안,남명 경린,hasDisciple
+화월 현간,남파 각초,hasDisciple
+화월 현간,퇴암 화일,hasDisciple
+화월 현간,매월 낙유,hasDisciple
+묵암 최상,사월 극원,hasDisciple
+묵암 최상,봉암 낙현,hasDisciple
+묵암 최상,설곡 관혜,hasDisciple
+묵암 최상,후암 도일,hasDisciple
+묵암 최상,월화 선기,hasDisciple
+묵암 최상,서암 혜학,hasDisciple
+응암 낭윤,호명 약운,hasDisciple
+응암 낭윤,희암 등찬,hasDisciple
+응암 낭윤,용운 어종,hasDisciple
+응암 낭윤,금봉 여옥,hasDisciple
+응암 낭윤,인파 영준,hasDisciple
+금파 달진,송악 투명,hasDisciple
+금파 달진,축붕,hasDisciple
+송악 투명,월성 성감,hasDisciple
+송악 투명,덕수,hasDisciple
+송악 투명,임규,hasDisciple
+송악 투명,지익,hasDisciple
+선운 영훈,중봉 문성,hasDisciple
+선운 영훈,와암 획린,hasDisciple
+선운 영훈,낙련 담수,hasDisciple
+선운 영훈,호연 임학,hasDisciple
+선운 영훈,율암 신징,hasDisciple
+금봉 학수,영송 염화,hasDisciple
+금봉 학수,함관,hasDisciple
+보응 위정,청송 능원,hasDisciple
+완화 처해,눌암 조훈,hasDisciple
+완화 처해,중봉 우징,hasDisciple
+중봉 우징,연파 유안,hasDisciple
+석실 명안,은암 청윤,hasDisciple
+석실 명안,지월 인담,hasDisciple
+석실 명안,청하 성심,hasDisciple
+석실 명안,원조 태휘,hasDisciple
+석실 명안,유지 태균,hasDisciple
+석실 명안,월송 만훈,hasDisciple
+석실 명안,현하 수화,hasDisciple
+석실 명안,취진 보열,hasDisciple
+석실 명안,해월 성현,hasDisciple
+석실 명안,금공 대유,hasDisciple
+석실 명안,금하 영현,hasDisciple
+석실 명안,태허 취간,hasDisciple
+석실 명안,송계 광건,hasDisciple
+석실 명안,천하 혜종,hasDisciple
+석실 명안,삼우 경환,hasDisciple
+석실 명안,용안 천묵,hasDisciple
+석실 명안,진곡 효일,hasDisciple
+석실 명안,대눌,hasDisciple
+지월 인담,정암 쌍학,hasDisciple
+지월 인담,염성 인찬,hasDisciple
+원조 태휘,신암 비현,hasDisciple
+원조 태휘,경암 석명,hasDisciple
+신암 비현,해운 월원,hasDisciple
+유지 태균,환공 계눌,hasDisciple
+월송 만훈,용암 밀안,hasDisciple
+현하 수화,태흠,hasDisciple
+현하 수화,법운,hasDisciple
+취진 보열,불암 달민,hasDisciple
+취진 보열,월파 찬익,hasDisciple
+취진 보열,월해 태변,hasDisciple
+월파 찬익,청파 호영,hasDisciple
+월파 찬익,포영,hasDisciple
+월해 태변,위징,hasDisciple
+해월 성현,우운 도연,hasDisciple
+해월 성현,나암 수연,hasDisciple
+해월 성현,모암 본정,hasDisciple
+진곡 효일,벽파 도징,hasDisciple
+서암 만훈,후암 정림,hasDisciple
+서암 만훈,취곡 영수,hasDisciple
+조봉 준각,소암 진척,hasDisciple
+소암 진척,낙파 쾌붕,hasDisciple
+낙파 쾌붕,해암 거순,hasDisciple
+우계 준익,제월 거해,hasDisciple
+우계 준익,화봉 회변,hasDisciple
+우계 준익,가암 혜우,hasDisciple
+벽오 추경,백매 재휴,hasDisciple
+청파 혜영,무념 신여,hasDisciple
+무념 신여,백봉 설우,hasDisciple
+무념 신여,침계 성현,hasDisciple
+백봉 설우,관해 성호,hasDisciple
+백봉 설우,정곡 인하,hasDisciple
+송암 위재,우하 자우,hasDisciple
+취암 해란,취봉 국구,hasDisciple
+취암 해란,월주 숙문,hasDisciple
+취암 해란,화봉 신원,hasDisciple
+취암 해란,송봉 태을,hasDisciple
+취암 해란,천불 혜기,hasDisciple
+취암 해란,금추_2,hasDisciple
+취암 해란,취탕,hasDisciple
+취암 해란,취름,hasDisciple
+취암 해란,도신,hasDisciple
+취봉 국구,환적 성관,hasDisciple
+취봉 국구,월응 설호,hasDisciple
+취봉 국구,설봉 극숭,hasDisciple
+취봉 국구,취운 찬흘,hasDisciple
+취봉 국구,응암 문인,hasDisciple
+취봉 국구,이환 여옥,hasDisciple
+취봉 국구,월파 정안,hasDisciple
+취봉 국구,운음 해안,hasDisciple
+취봉 국구,월봉 책헌,hasDisciple
+취봉 국구,운암 수한,hasDisciple
+취봉 국구,웅봉 영윤,hasDisciple
+취봉 국구,허월 태희,hasDisciple
+취봉 국구,제운 도원,hasDisciple
+취봉 국구,호월 극빈,hasDisciple
+환적 성관,파암 철조,hasDisciple
+환적 성관,이구 은관,hasDisciple
+이구 은관,벽소 득균,hasDisciple
+취운 찬흘,추봉 견원,hasDisciple
+추봉 견원,은파 일혜,hasDisciple
+이환 여옥,월송 응상,hasDisciple
+월송 응상,월영 태서,hasDisciple
+월봉 책헌,태명 천붕,hasDisciple
+월봉 책헌,한송 득관,hasDisciple
+태명 천붕,성봉 상현,hasDisciple
+태명 천붕,용파 윤서,hasDisciple
+태명 천붕,용봉 정위,hasDisciple
+태명 천붕,용암 계율,hasDisciple
+운암 수한,시성 진현,hasDisciple
+운암 수한,화월 원오,hasDisciple
+제운 도원,영월 징혜,hasDisciple
+제운 도원,벽허 관휴,hasDisciple
+제운 도원,벽봉 삼선,hasDisciple
+제운 도원,환허 성희,hasDisciple
+호월 극빈,조월 정혜,hasDisciple
+호월 극빈,백월 원해,hasDisciple
+호월 극빈,혜월 상오,hasDisciple
+백월 원해,화월 숙행,hasDisciple
+혜월 상오,영월 홍제,hasDisciple
+화봉 신원,명곡 사백,hasDisciple
+화봉 신원,용곡 일심,hasDisciple
+화봉 신원,귀주 초우,hasDisciple
+화봉 신원,백천 학해,hasDisciple
+화봉 신원,풍암 채진,hasDisciple
+화봉 신원,한봉 신미,hasDisciple
+화봉 신원,무곡 문학,hasDisciple
+화봉 신원,영암 선휘,hasDisciple
+화봉 신원,풍곡 행위,hasDisciple
+명곡 사백,평파 처흠,hasDisciple
+평파 처흠,봉파 성변,hasDisciple
+평파 처흠,덕파 법명,hasDisciple
+평파 처흠,월파 혜원,hasDisciple
+평파 처흠,계월 연숙,hasDisciple
+덕파 법명,청하 원신,hasDisciple
+월파 혜원,청암 계백,hasDisciple
+월파 혜원,백암 소적,hasDisciple
+월파 혜원,문숙,hasDisciple
+청암 계백,남월 인희,hasDisciple
+청암 계백,풍곡 치윤,hasDisciple
+백암 소적,용화 총현,hasDisciple
+백암 소적,영담 영준,hasDisciple
+계월 연숙,봉명 혜란,hasDisciple
+계월 연숙,영해 정해,hasDisciple
+계월 연숙,용파 광신,hasDisciple
+용곡 일심,고암 성신,hasDisciple
+용곡 일심,영곡 극찰,hasDisciple
+용곡 일심,덕암 천흠,hasDisciple
+고암 성신,오봉 치형,hasDisciple
+고암 성신,천곡 석함,hasDisciple
+고암 성신,학봉 원변,hasDisciple
+오봉 치형,설송 조감,hasDisciple
+학봉 원변,송파 성침,hasDisciple
+백천 학해,취허 혜언,hasDisciple
+백천 학해,천봉 학현,hasDisciple
+백천 학해,항련 태흘,hasDisciple
+백천 학해,상곡 학순,hasDisciple
+백천 학해,용암 명혜,hasDisciple
+천봉 학현,관공 방흠,hasDisciple
+천봉 학현,영해 형준,hasDisciple
+천봉 학현,화월 형준,hasDisciple
+천봉 학현,송월 형녈,hasDisciple
+천봉 학현,오봉 금책,hasDisciple
+천봉 학현,영응 경원,hasDisciple
+천봉 학현,상곡 정율,hasDisciple
+천봉 학현,월영 극담,hasDisciple
+천봉 학현,송계 해변,hasDisciple
+천봉 학현,벽봉 덕련,hasDisciple
+천봉 학현,해월 성열,hasDisciple
+천봉 학현,금화 의습,hasDisciple
+화월 형준,광해 운오,hasDisciple
+영암 선휘,용파 응신,hasDisciple
+영암 선휘,송암 효이,hasDisciple
+영암 선휘,백파 덕찬,hasDisciple
+영암 선휘,미운 묘현,hasDisciple
+용파 응신,춘곡 축민,hasDisciple
+용파 응신,금곡 두징,hasDisciple
+용파 응신,산곡 천정,hasDisciple
+용파 응신,학림 시총,hasDisciple
+설파 민기,영곡 덕현,hasDisciple
+영곡 덕현,서암 일화,hasDisciple
+영곡 덕현,희미 의진,hasDisciple
+서암 일화,석담 흥열,hasDisciple
+성곡 철조,구암 민정,hasDisciple
+성곡 철조,보응 인기,hasDisciple
+성곡 철조,백봉 자이,hasDisciple
+성곡 철조,적성 성정,hasDisciple
+성곡 철조,추암 성제,hasDisciple
+성곡 철조,향파 묘경,hasDisciple
+성곡 철조,도영,hasDisciple
+성곡 철조,각섬,hasDisciple
+성곡 철조,성훈,hasDisciple
+성곡 철조,두영,hasDisciple
+성곡 철조,계순,hasDisciple
+성곡 철조,웅변,hasDisciple
+성곡 철조,천우_2,hasDisciple
+성곡 철조,천계,hasDisciple
+구암 민정,용암 원우,hasDisciple
+구암 민정,정선,hasDisciple
+적성 성정,송곡 유탄,hasDisciple
+적성 성정,운암 두신,hasDisciple
+적성 성정,선파 경흔,hasDisciple
+적성 성정,명파 담극,hasDisciple
+적성 성정,두징,hasDisciple
+적성 성정,광해,hasDisciple
+운암 두신,해안 운찬,hasDisciple
+운암 두신,완월 치옥,hasDisciple
+운암 두신,금파 혜조,hasDisciple
+운암 두신,송파 인휘,hasDisciple
+완월 치옥,평파 묘징,hasDisciple
+완월 치옥,설송 쾌희,hasDisciple
+선파 경흔,은성 자간,hasDisciple
+은성 자간,영봉 두창,hasDisciple
+명파 담극,우담 정빈,hasDisciple
+명파 담극,일성 학견,hasDisciple
+명파 담극,덕암 명륵,hasDisciple
+명파 담극,송곡 보안,hasDisciple
+명파 담극,정곡 묘찰,hasDisciple
+명파 담극,용파 처심,hasDisciple
+우담 정빈,송곡 탁훈,hasDisciple
+우담 정빈,송원 학철,hasDisciple
+우담 정빈,원봉 이정,hasDisciple
+우담 정빈,성월 인종,hasDisciple
+송원 학철,환곡 담선,hasDisciple
+일성 학견,해안 보인,hasDisciple
+일성 학견,청월 법인,hasDisciple
+일성 학견,덕파 천찰,hasDisciple
+휴암 천민,후목 응화,hasDisciple
+휴암 천민,회관 선준,hasDisciple
+채진 각현,태양 택취,hasDisciple
+청담 처신,용연 혜현,hasDisciple
+현해 각선,상해,hasDisciple
+현해 각선,수여_2,hasDisciple
+상해,평파 성원,hasDisciple
+상해,금곡 수여,hasDisciple
+상해,소영 두인,hasDisciple
+백곡 처능,구암 승각,hasDisciple
+백곡 처능,식영 진명,hasDisciple
+백곡 처능,법형,hasDisciple
+백곡 처능,일호,hasDisciple
+백곡 처능,옥명_2,hasDisciple
+백곡 처능,조영_1,hasDisciple
+백곡 처능,회선,hasDisciple
+백곡 처능,일명,hasDisciple
+백곡 처능,초화,hasDisciple
+백곡 처능,성정,hasDisciple
+백곡 처능,법란,hasDisciple
+백곡 처능,영초,hasDisciple
+백곡 처능,계징_2,hasDisciple
+백곡 처능,계심,hasDisciple
+백곡 처능,법령,hasDisciple
+백곡 처능,경호_2,hasDisciple
+식영 진명,대지 해연,hasDisciple
+식영 진명,설빈 사순,hasDisciple
+침허 율계,죽계 승현,hasDisciple
+침허 율계,월계 응초,hasDisciple
+죽계 승현,낙은 성눌,hasDisciple
+월계 응초,추월 계은,hasDisciple
+월계 응초,구암 쾌경,hasDisciple
+구암 쾌경,연주 세제,hasDisciple
+연주 세제,취월 봉일,hasDisciple
+고운 정특,청봉 수영,hasDisciple
+청봉 수영,상능,hasDisciple
+청봉 수영,도림,hasDisciple
+청봉 수영,연봉,hasDisciple
+청봉 수영,쌍혜_2,hasDisciple
+모운 진언,보광 원민,hasDisciple
+모운 진언,혹암 현정,hasDisciple
+모운 진언,해운 민오,hasDisciple
+모운 진언,진허 경정,hasDisciple
+모운 진언,운암 처명,hasDisciple
+모운 진언,회은 사원,hasDisciple
+모운 진언,태조 광밀,hasDisciple
+모운 진언,종원,hasDisciple
+모운 진언,처운_2,hasDisciple
+모운 진언,조영_2,hasDisciple
+모운 진언,처경,hasDisciple
+보광 원민,회암 정혜,hasDisciple
+보광 원민,면추 상국,hasDisciple
+보광 원민,충허 법관,hasDisciple
+회암 정혜,풍암 옥잠,hasDisciple
+회암 정혜,이암 희열,hasDisciple
+회암 정혜,한암 성안,hasDisciple
+회암 정혜,운거 초한,hasDisciple
+회암 정혜,죽암 자민,hasDisciple
+회암 정혜,도암 홍철,hasDisciple
+회암 정혜,용암 채청,hasDisciple
+회암 정혜,송암 탈원,hasDisciple
+회암 정혜,우암 호경,hasDisciple
+회암 정혜,서악 도태,hasDisciple
+회암 정혜,무가 재욱,hasDisciple
+회암 정혜,모암 체규,hasDisciple
+회암 정혜,무외 각연,hasDisciple
+회암 정혜,문곡 영회,hasDisciple
+회암 정혜,염암 취우,hasDisciple
+회암 정혜,송월 보각,hasDisciple
+회암 정혜,한송 홍민,hasDisciple
+회암 정혜,화봉 조원,hasDisciple
+회암 정혜,금곡 수오,hasDisciple
+회암 정혜,영봉 유선,hasDisciple
+회암 정혜,구암 국상,hasDisciple
+회암 정혜,남봉 문우,hasDisciple
+회암 정혜,취암 숙문,hasDisciple
+회암 정혜,상곡 우구,hasDisciple
+이암 희열,사암 치철,hasDisciple
+이암 희열,무구 성조,hasDisciple
+한암 성안,구봉 약눌,hasDisciple
+한암 성안,학봉 각원,hasDisciple
+한암 성안,추파 홍유,hasDisciple
+한암 성안,쌍암 최유,hasDisciple
+구봉 약눌,서암 담서,hasDisciple
+추파 홍유,백운 문연,hasDisciple
+추파 홍유,해운 척제,hasDisciple
+운거 초한,동파 진초,hasDisciple
+죽암 자민,석우 우천,hasDisciple
+도암 홍철,환우 능윤,hasDisciple
+환우 능윤,낭월 성천,hasDisciple
+환우 능윤,설성 인혜,hasDisciple
+환우 능윤,정곡 성여,hasDisciple
+환우 능윤,영곡 탄희,hasDisciple
+환우 능윤,평곡 준해,hasDisciple
+용암 채청,경암 성일,hasDisciple
+용암 채청,검재 철관,hasDisciple
+용암 채청,옥암 성천,hasDisciple
+용암 채청,설봉 경오,hasDisciple
+용암 채청,성곡 의일,hasDisciple
+용암 채청,취봉 진철,hasDisciple
+용암 채청,사암 지철,hasDisciple
+설봉 경오,월파 타성,hasDisciple
+설봉 경오,용파 지찬,hasDisciple
+설봉 경오,월하 태규,hasDisciple
+설봉 경오,벽허 보제,hasDisciple
+설봉 경오,남파 보위,hasDisciple
+설봉 경오,회성 태운,hasDisciple
+설봉 경오,운파 타조,hasDisciple
+설봉 경오,오봉 금찬,hasDisciple
+설봉 경오,취암 위관,hasDisciple
+설봉 경오,우월 서규,hasDisciple
+설봉 경오,금곡 의화,hasDisciple
+설봉 경오,금악 유붕,hasDisciple
+취봉 진철,무경 영견,hasDisciple
+송암 탈원,계월 최참,hasDisciple
+송암 탈원,화담 선옥,hasDisciple
+송암 탈원,추담 사인,hasDisciple
+송암 탈원,우송 대백,hasDisciple
+송암 탈원,금곡 의홍,hasDisciple
+송암 탈원,회계 포일,hasDisciple
+송암 탈원,응암 임행,hasDisciple
+송암 탈원,동하 달경,hasDisciple
+송암 탈원,용강 희운,hasDisciple
+송암 탈원,용운 거봉,hasDisciple
+송암 탈원,금곡 탄붕,hasDisciple
+계월 최참,영월 위심,hasDisciple
+계월 최참,월곡 자담,hasDisciple
+계월 최참,해봉 민옥,hasDisciple
+화담 선옥,백봉 풍운,hasDisciple
+화담 선옥,하봉 도경,hasDisciple
+화담 선옥,취봉 득청,hasDisciple
+우암 호경,강월 석원,hasDisciple
+우암 호경,기암 발성,hasDisciple
+우암 호경,우곡 최안,hasDisciple
+우암 호경,봉암 우환,hasDisciple
+우암 호경,모암 현징,hasDisciple
+우암 호경,정암 성훈,hasDisciple
+우암 호경,추봉 태엄,hasDisciple
+서악 도태,운곡 성징,hasDisciple
+서악 도태,태암 붕연,hasDisciple
+서악 도태,동곡 회붕,hasDisciple
+서악 도태,용곡 유백,hasDisciple
+서악 도태,용파 여일,hasDisciple
+서악 도태,영파 채숙,hasDisciple
+서악 도태,벽파 덕우,hasDisciple
+서악 도태,동은 통혜,hasDisciple
+서악 도태,구봉 성수,hasDisciple
+모암 체규,월파 호징,hasDisciple
+문곡 영회,매곡 채찬,hasDisciple
+문곡 영회,노곡 화일,hasDisciple
+문곡 영회,완허 태영,hasDisciple
+동림 혜원,이곡 효선,hasDisciple
+동림 혜원,소연 해천,hasDisciple
+동림 혜원,금파 성탄,hasDisciple
+동림 혜원,반송 연우,hasDisciple
+동림 혜원,백심 탁린,hasDisciple
+동림 혜원,청소 보영,hasDisciple
+연화 인욱,구련 선하,hasDisciple
+연화 인욱,구봉 처열,hasDisciple
+동계 경일,월주 징원,hasDisciple
+동계 경일,월송 재찬,hasDisciple
+동계 경일,풍한 경민,hasDisciple
+월주 징원,능침 선신,hasDisciple
+월주 징원,청련 수원,hasDisciple
+월주 징원,금파 탄원,hasDisciple
+능침 선신,만포 취연,hasDisciple
+능침 선신,쾌수,hasDisciple
+청련 수원,낙파 능찬,hasDisciple
+청련 수원,용파 이열,hasDisciple
+벽천 정현,취은 옥수,hasDisciple
+제하 청순,향곡 회안,hasDisciple
+제하 청순,취백 인헌,hasDisciple
+유곡 청경,흠파 법승,hasDisciple
+유곡 청경,신초,hasDisciple
+한계 현일,벽련 의명,hasDisciple
+한계 현일,백화 찬영_2,hasDisciple
+한계 현일,청련 유관,hasDisciple
+송암 계익,회곡 의엄,hasDisciple
+송암 계익,무기 상계,hasDisciple
+송암 계익,운월 학천,hasDisciple
+송암 계익,법운 홍택,hasDisciple
+송암 계익,무위 수천,hasDisciple
+송암 계익,현준_2,hasDisciple
+회곡 의엄,해월 상조,hasDisciple
+회곡 의엄,각륵,hasDisciple
+무기 상계,함응 철륜,hasDisciple
+뇌정 응묵,벽천 정운,hasDisciple
+뇌정 응묵,추계 성안,hasDisciple
+뇌정 응묵,대오,hasDisciple
+뇌정 응묵,상천,hasDisciple
+뇌정 응묵,성견,hasDisciple
+추계 성안,회영 신희,hasDisciple
+추계 성안,설헌 훈계,hasDisciple
+추계 성안,영헌,hasDisciple
+대가 희옥,벽허 탄원,hasDisciple
+대가 희옥,침계 삼인,hasDisciple
+송계 성현,유영 영철,hasDisciple
+송계 성현,우암 혜림,hasDisciple
+송계 성현,천우,hasDisciple
+우암 혜림,소한 대수,hasDisciple
+우암 혜림,정암 삼극,hasDisciple
+고한 희언_1,각원,hasDisciple
+고한 희언_1,영한,hasDisciple
+고한 희언_1,종열,hasDisciple
+환적 인문,허원 정현,hasDisciple
+허원 정현,함영 심영,hasDisciple
+포허 담수,응호,hasDisciple
+포허 담수,처학,hasDisciple
