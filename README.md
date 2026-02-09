@@ -15,12 +15,12 @@ This repository shares node and edge data for 3,321 monks recorded in the Haedon
 
 ## 🌐 데이터와 네트워크에 대하여 / About the Data and Network
 
-# 데이터 활용 / Data Usage
+### 데이터 활용 / Data Usage
 - `서역중화해동불조원류-해동원류-Node.csv`와 `서역중화해동불조원류-해동원류-Edge.csv`는 인문학 및 불교학 관련 제반 연구에 자유롭게 활용·가공하실 수 있습니다. / The Node and Edge data files can be freely used and processed for various research purposes in the humanities and Buddhist studies.
 
-# 시각화 웹사이트 / Visualization Website
+### 시각화 웹사이트 / Visualization Website
 - `서역중화해동불조원류-해동원류.gephi`는 승려 검색 및 법사(法師)-법제(法弟) 관계 탐색이 가능한 웹사이트로 발행하였습니다. / A website is published  based on the Gephi file, where users can search for specific monks and explore Master-Disciple relationships.
 - 접속 주소 / Access URL: https://2h1xun.github.io/DharmaLineage/
 
-# 업데이트 계획 / Update Plan
+### 업데이트 계획 / Update Plan
 - 본 데이터는 오탈자 수정 및 생몰년 부기 등을 위해 지속적으로 업데이트됩니다. / This data is continuously updated to correct typographical errors and add supplementary information, such as birth and death dates.
