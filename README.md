@@ -23,7 +23,7 @@ This repository shares node and edge data for 3,321 monks recorded in the *Haedo
 ### 시각화 웹사이트 / Visualization Website
 - `서역중화해동불조원류-해동원류.gephi`는 승려 검색 및 법사(法師)-법제(法弟) 관계 탐색이 가능한 웹사이트로 발행하였습니다.
 - *A website is published  based on the Gephi file, where users can search for specific monks and explore Master-Disciple relationships.*
-- 접속 주소 / Access URL: https://2h1xun.github.io/DharmaLineage/
+- 접속 주소 / Access URL: https://2hixun.github.io/DharmaLineage/
 
 ### 업데이트 계획 / Update Plan
 - 본 데이터는 오탈자 수정 및 생몰년 부기 등을 위해 지속적으로 업데이트됩니다.
