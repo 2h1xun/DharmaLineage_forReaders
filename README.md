@@ -28,3 +28,7 @@ This repository shares node and edge data for 3,321 monks recorded in the *Haedo
 ### 업데이트 계획 / Update Plan
 - 본 데이터는 오탈자 수정 및 생몰년 부기 등을 위해 지속적으로 업데이트됩니다.
 - *This data is continuously updated to correct typographical errors and add supplementary information, such as birth and death dates.*
+
+## 📄 작업 과정에 대한 세부 내용 / Detailed Work Process
+- 해당 네트워크 설계의 작업 과정(이본 검토, 데이터 편찬, 그래프 출력 등)에 대한 세부 내용은 [「조선 후기 법맥 네트워크 설계」](https://journal.kabs.re.kr/media/sites/ksbs/2026-086-00/N0060860012/N0060860012.pdf)를 참조하여 주시기 바랍니다.
+- For detailed information on the network design process (including the review of variant editions, data compilation, and graph generation), please refer to ["Design of a Dharma Lineage Network for Late Joseon Monks"](https://journal.kabs.re.kr/media/sites/ksbs/2026-086-00/N0060860012/N0060860012.pdf).
